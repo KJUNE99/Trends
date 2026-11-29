@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-28T15:35:59.775626+00:00",
+ "fetched_at": "2026-11-29T15:37:34.496013+00:00",
  "items": [
   {
    "arxiv": "https://arxiv.org/abs/2611.34363",
@@ -30,7 +30,7 @@
    "summary": "Reinforcement learning (RL) for text-to-SQL agents pays a query when its result matches the reference on one database. However, a wrong query can match by luck when the data lack the rows that expose its bug. We study a counterfactual-database (CF) reward…",
    "thumb": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.34363.png",
    "title": "Single-Database Rewards Are Hackable: Counterfactual Execution for Trustworthy Text-to-SQL RL",
-   "upvotes": 4
+   "upvotes": 5
   },
   {
    "arxiv": "https://arxiv.org/abs/2611.28732",
@@ -114,7 +114,7 @@
    "summary": "Agent harnesses today manage context on the model's behalf: when the window fills, the harness triggers a compaction that summarizes the history. We study the alternative, model-driven context management, in which the model itself decides when and what to…",
    "thumb": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.34147.png",
    "title": "Letting Models Manage Their Own Context: Where We Stand",
-   "upvotes": 12
+   "upvotes": 15
   },
   {
    "arxiv": "https://arxiv.org/abs/2611.34777",
@@ -140,7 +140,7 @@
    "summary": "Group-based reinforcement learning with verifiable rewards often yields all-fail groups on long-horizon agent tasks: every sampled trajectory receives zero reward, leaving group-relative methods without a reward-based policy gradient. A common remedy supplies…",
    "thumb": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.34777.png",
    "title": "When Every Rollout Fails: Splicing Learner-Conditioned Options into Long-Horizon Agent RL",
-   "upvotes": 3
+   "upvotes": 4
   },
   {
    "arxiv": "https://arxiv.org/abs/2611.34756",
@@ -168,7 +168,7 @@
    "summary": "Fully online on-policy distillation (OPD) is costly for long-horizon agents because each update depends on fresh environment rollouts. Prefix replay offers an efficient alternative by sampling current-student responses from stored histories, reducing idle…",
    "thumb": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.34756.png",
    "title": "Collect for Coverage, Replay with Evidence: Adaptive and Efficient On-Policy Distillation for Long-Horizon Agents",
-   "upvotes": 3
+   "upvotes": 4
   },
   {
    "arxiv": "https://arxiv.org/abs/2611.34939",
@@ -288,7 +288,7 @@
    "summary": "LLM agents have made remarkable progress in robot manipulation, yet they suffer from expensive inference, dense step-by-step control, and tool bottlenecks. We introduce SOLVE, a training-free, versatile and efficient agent policy: a multimodal LLM agent…",
    "thumb": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.34750.png",
    "title": "SOLVE: Sparse, Ordered Keyposes Make LLM Agents Versatile and Efficient Robot Manipulator",
-   "upvotes": 1
+   "upvotes": 2
   },
   {
    "arxiv": "https://arxiv.org/abs/2611.34420",
@@ -972,7 +972,7 @@
    "summary": "Pretrained visual representations accelerate generative learning by abstracting away appearance and spatial detail. Yet the same abstraction makes the return to pixels far harder, shifting much of the burden onto a larger decoder. We ask why the…",
    "thumb": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.34782.png",
    "title": "Generation as Reverse Encoding",
-   "upvotes": 2
+   "upvotes": 5
   },
   {
    "arxiv": "https://arxiv.org/abs/2611.34719",
@@ -1027,7 +1027,7 @@
    "summary": "Computer-using agents are increasingly expected to complete realistic user goals rather than isolated GUI actions. However, existing benchmarks typically isolate web, mobile, or desktop environments, leaving it unclear whether a single generalist agent can…",
    "thumb": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.34232.png",
    "title": "OS-Omni: Benchmarking Generalist Computer-Using Agents on Long-Horizon Workflows Across Platforms",
-   "upvotes": 113
+   "upvotes": 116
   },
   {
    "arxiv": "https://arxiv.org/abs/2611.34852",
@@ -1058,7 +1058,7 @@
    "summary": "Deep research agents gather information from multiple sources and synthesize it into reports on complex, open-ended questions. Existing benchmarks assess report quality along several dimensions, but lack a dedicated knowledge-centric evaluation of which…",
    "thumb": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.34852.png",
    "title": "DRBench Pro: A Knowledge-Centric Benchmark for Professional Deep Research Agents",
-   "upvotes": 25
+   "upvotes": 26
   },
   {
    "arxiv": "https://arxiv.org/abs/2611.34290",
@@ -1086,7 +1086,7 @@
    "summary": "Modern video foundation models generate high-quality short clips, but preserving long-video consistency and correctly depicting event-driven state changes remain challenging. Existing agentic workflows face these challenges because continual planning and…",
    "thumb": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.34290.png",
    "title": "StateWeaver: Multi-Agent Coordination of Story-State Transitions for Long-Horizon Video Generation",
-   "upvotes": 27
+   "upvotes": 29
   },
   {
    "arxiv": "https://arxiv.org/abs/2611.34813",
@@ -1114,7 +1114,7 @@
    "summary": "Video generation models are increasingly evaluated as visual reasoners: given a first frame and a natural-language prompt, can the model produce the video in which the specified task is carried out? The paradigm is considered advantageous because the…",
    "thumb": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.34813.png",
    "title": "Solve Vision with Code: Coding Agents Are Stronger Visual Reasoners Than Video Models",
-   "upvotes": 61
+   "upvotes": 67
   },
   {
    "arxiv": "https://arxiv.org/abs/2611.34693",
@@ -1143,7 +1143,7 @@
    "summary": "Interactive world models must generate video continuously while responding promptly to user actions. Real-time throughput alone leaves input latency unresolved: coarse generation blocks delay action updates, and generation after input adds work to the…",
    "thumb": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.34693.png",
    "title": "ShowNow: Fine-Grained Speculative Streaming for Responsive World Models",
-   "upvotes": 22
+   "upvotes": 23
   },
   {
    "arxiv": "https://arxiv.org/abs/2611.34457",
@@ -1171,7 +1171,7 @@
    "summary": "Recent video generators produce realistic videos, yet controlling how scenes unfold remains challenging. Structural proxies, such as animated 3D blockouts, guide generation by specifying scene layout, motion, camera behavior, and event order. However, these…",
    "thumb": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.34457.png",
    "title": "ProxyGenBench: Benchmarking Proxy-Guided Video Generation",
-   "upvotes": 36
+   "upvotes": 37
   },
   {
    "arxiv": "https://arxiv.org/abs/2611.34051",
@@ -1199,7 +1199,7 @@
    "summary": "Linear attention offers an efficient solution for long-sequence modeling via linear complexity and fixed-size recurrent states. Gated DeltaNet-2 (GDN-2) introduces independent channel-wise control over erasure and writing, enhancing state-update…",
    "thumb": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.34051.png",
    "title": "Stable Gated DeltaNet-2: Understanding and Mitigating Recurrent State Instability",
-   "upvotes": 134
+   "upvotes": 138
   },
   {
    "arxiv": "https://arxiv.org/abs/2611.33885",
@@ -1952,7 +1952,7 @@
    "summary": "A language-model decoder carries state between decoding steps, and in hardware a wrong state update can leave the current token correct and corrupt the output several tokens later, so a design can pass output tests and still be wrong. AIChipBench asks what…",
    "thumb": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.33093.png",
    "title": "AIChipBench: Benchmarking LLM Agents for Automated AI Accelerator Design",
-   "upvotes": 4
+   "upvotes": 6
   },
   {
    "arxiv": "https://arxiv.org/abs/2611.32335",
@@ -2060,7 +2060,7 @@
    "summary": "Decision models are language models fine-tuned to return a probability for each option of a typed query, which routers and guardrails threshold directly. They are built on multilingual bases but ranked almost entirely in English. We evaluate 25 top-ranked…",
    "thumb": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.33307.png",
    "title": "Lost in Translation, Not in Confidence: Benchmarking and Calibrating Multilingual Decision Models",
-   "upvotes": 5
+   "upvotes": 6
   },
   {
    "arxiv": "https://arxiv.org/abs/2611.32002",
@@ -2115,7 +2115,7 @@
    "summary": "Coding agents can generate runnable games from natural-language descriptions. However, a runnable game does not guarantee an excellent gameplay experience for players. In our view, a playful game should provide 1) reliable core functionality, 2) appealing…",
    "thumb": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.33457.png",
    "title": "Playfulness as Feedback for Agentic Game Development",
-   "upvotes": 22
+   "upvotes": 23
   },
   {
    "arxiv": "https://arxiv.org/abs/2611.32473",
@@ -2197,7 +2197,7 @@
    "summary": "Agent-orchestrated robot systems combine the general reasoning capability of multimodal agents with the precise physical control of learned visuomotor policies. Yet such systems often fail at the moment of handoff: a policy is reliable only from a limited set…",
    "thumb": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.32238.png",
    "title": "Boundary-Aware Policy Learning for Agent-Orchestrated Robot Manipulation",
-   "upvotes": 7
+   "upvotes": 8
   },
   {
    "arxiv": "https://arxiv.org/abs/2611.32993",
@@ -2209,7 +2209,7 @@
     "Yilong Hu",
     "Yunhao Bai"
    ],
-   "comments": 2,
+   "comments": 4,
    "date": "2026-11-23T19:00:00+00:00",
    "github": "https://github.com/juntaoJianggavin/Radev",
    "id": "2611.32993",
@@ -2227,7 +2227,7 @@
    "summary": "Structured clinical decisions from volumetric computed tomography (CT) require anatomically grounded predictions and calibrated confidence estimates. However, existing 3D medical multimodal models often suffer from uncalibrated autoregressive decoding and…",
    "thumb": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.32993.png",
    "title": "Decision-Native Multimodal Clinical Modeling via Anatomical Grounding and Confidence Calibration",
-   "upvotes": 3
+   "upvotes": 5
   },
   {
    "arxiv": "https://arxiv.org/abs/2611.31225",
@@ -3369,7 +3369,7 @@
    "summary": "Entity disambiguation (mapping ambiguous mentions in text to entities in a knowledge base) is a foundational step in tasks such as knowledge graph construction, question answering, and information extraction. Recent work has applied LLMs to this problem…",
    "thumb": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.30334.png",
    "title": "When Does Reasoning Help Entity Disambiguation? Small LLMs In-Domain and Under Shift",
-   "upvotes": 3
+   "upvotes": 4
   },
   {
    "arxiv": "https://arxiv.org/abs/2611.31237",
@@ -3466,7 +3466,7 @@
     "Long Zhang",
     "Zixin Ding"
    ],
-   "comments": 3,
+   "comments": 5,
    "date": "2026-11-22T19:00:00+00:00",
    "github": "https://github.com/costa-nus/LCEBench",
    "id": "2611.30494",
@@ -3482,7 +3482,7 @@
    "summary": "As large language models (LLMs) are used in more and more new tasks, context engineering becomes a fundamental method to efficiently steer LLMs by constructing instruction prompts or metadata without intensive training. A growing number of LLM context…",
    "thumb": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.30494.png",
    "title": "Revisiting LLMs as Context Engineers",
-   "upvotes": 5
+   "upvotes": 7
   },
   {
    "arxiv": "https://arxiv.org/abs/2611.31516",
@@ -3510,7 +3510,7 @@
    "summary": "Initialization-free bundle adjustment (InitFree BA) aims to jointly recover camera poses and scene structure without requiring an initial global estimate. It is a very challenging problem, especially compared to traditional BA where a good estimation is…",
    "thumb": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.31516.png",
    "title": "InitFree-SfM: When Initialization-Free Bundle Adjustment meets Learned Structure-from-Motion",
-   "upvotes": 1
+   "upvotes": 2
   },
   {
    "arxiv": "https://arxiv.org/abs/2611.31155",
@@ -3533,7 +3533,7 @@
    "summary": "A publicly available dataset of 62029 rank-23 schemes for 3times3 matrix multiplication is presented. Every scheme in it has its own rank pattern, an invariant formed by the ranks of the factor matrices of a scheme, so all schemes are pairwise inequivalent…",
    "thumb": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.31155.png",
    "title": "So Many Ways to Multiply 3times3 Matrices: A Large Dataset of Rank-23 Schemes",
-   "upvotes": 0
+   "upvotes": 1
   },
   {
    "arxiv": "https://arxiv.org/abs/2611.31491",
@@ -3556,7 +3556,7 @@
    "summary": "Spatial arbitrage pricing theory (S-APT) extends factor models to allow returns to spill over between connected firms, beyond what common risk factors explain. In recent years, tabular foundation models (TFMs) have matched or outperformed tuned…",
    "thumb": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.31491.png",
    "title": "Pretrained Tabular Features and the Measurement of Financial Proximity",
-   "upvotes": 1
+   "upvotes": 2
   },
   {
    "arxiv": "https://arxiv.org/abs/2611.31619",
@@ -3580,7 +3580,7 @@
    "summary": "A foundation model for time series is pretrained once and then asked to forecast series it has never seen, so the evidence for it is its score on held-out datasets. Such datasets are scarce, and a few public leaderboards carry most comparisons, yet none of…",
    "thumb": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.31619.png",
    "title": "What a Forecasting Leaderboard Can Establish: Resolution Reporting for Zero-Shot Time-Series Models",
-   "upvotes": 59
+   "upvotes": 60
   },
   {
    "arxiv": "https://arxiv.org/abs/2611.30483",
@@ -3607,7 +3607,7 @@
    "summary": "AI agents now run statements against production databases, and several of the incidents that followed deleted production data, which came back only through backups or the provider's help. We ask what decides the damage when such an agent makes a mistake: the…",
    "thumb": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.30483.png",
    "title": "When an AI agent makes a mistake in a database, what decides the damage?",
-   "upvotes": 4
+   "upvotes": 5
   },
   {
    "arxiv": "https://arxiv.org/abs/2611.29969",
@@ -3633,7 +3633,7 @@
    "summary": "Situated 3D reasoning requires embodied agents to interpret objects, scene geometry, and viewpoint dependent spatial relations. Existing methods learn grounded interactions from supervised traces, but largely imitate prescribed evidence acquisition patterns…",
    "thumb": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.29969.png",
    "title": "CARE-3D: Reinforcement Learning for Evidence Grounded Agentic Reasoning in Situated 3D Scenes",
-   "upvotes": 1
+   "upvotes": 2
   },
   {
    "arxiv": "https://arxiv.org/abs/2611.30025",
@@ -3649,7 +3649,7 @@
    "linked": {
     "datasets": 0,
     "models": 1,
-    "spaces": 0,
+    "spaces": 1,
     "top_datasets": [],
     "top_models": [
      "yumakemore/DAWIN"
@@ -3659,7 +3659,7 @@
    "summary": "Conventional artificial neurons separate spatial feature aggregation from continuous physical time, limiting their ability to model irregular observations. We introduce the Damped Atomic Wave Integration Neuron (DAWIN), a continuous-time primitive for…",
    "thumb": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.30025.png",
    "title": "Damped Atomic Wave Integration Neurons (DAWIN): A Universal Primitive for Continuous-Time Spatiotemporal Learning",
-   "upvotes": 2
+   "upvotes": 3
   },
   {
    "arxiv": "https://arxiv.org/abs/2611.30723",
@@ -3686,7 +3686,7 @@
    "summary": "Speech language models (LMs) generate speech as sequences of discrete tokens. Their tokenizer must therefore preserve both acoustic detail and linguistic content at a low bitrate. Semantic-enhanced tokenizers may lose acoustic detail, whereas…",
    "thumb": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.30723.png",
    "title": "BiSAT: Bidirectionally Aligned Semantic-Acoustic Tokenization for Speech Language Models",
-   "upvotes": 2
+   "upvotes": 3
   },
   {
    "arxiv": "https://arxiv.org/abs/2611.29590",
@@ -3971,7 +3971,7 @@
    "summary": "Agentic pipelines that combine graph detectors, deterministic rules, retrieval-augmented generation and an LLM judge are being proposed to monitor illicit cryptocurrency flows and to write regulation-citing justifications for analysts. They are evaluated on…",
    "thumb": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.29829.png",
    "title": "Who Makes the Decision? Auditing an Agentic LLM Pipeline for Illicit Cryptocurrency Transaction Monitoring",
-   "upvotes": 1
+   "upvotes": 2
   },
   {
    "arxiv": "https://arxiv.org/abs/2611.29259",
@@ -4211,7 +4211,7 @@
    "summary": "When visual context makes an ordinary request unsafe to answer as asked, a blanket refusal may leave the user's need unresolved. Choosing how to help requires distinguishing an established hazard from a condition that still needs verification, a distinction…",
    "thumb": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.28849.png",
    "title": "Guarding with Judgment: Learning to Intervene for Multimodal Safety",
-   "upvotes": 2
+   "upvotes": 4
   },
   {
    "arxiv": "https://arxiv.org/abs/2611.27915",
@@ -4548,7 +4548,7 @@
    "summary": "Autoresearch agents, which autonomously design, run, and refine experiments, are accelerating scientific progress, particularly in AI research. However, existing agents rely on harnesses that combine multiple mechanisms, making it difficult to determine how…",
    "thumb": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.28244.png",
    "title": "Demystifying the Autoresearch Harness: How Context and Skills Shape Self-Evolving Agents",
-   "upvotes": 5
+   "upvotes": 6
   },
   {
    "arxiv": "https://arxiv.org/abs/2611.27112",
@@ -4571,7 +4571,7 @@
    "summary": "Teams put a one-page rules file in a repository and call it a control on coding agents. A registered study found agents rarely look up a repository's contribution rules. I asked the security question: what does a rules file do at a boundary, against a gate? I…",
    "thumb": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.27112.png",
    "title": "Markdown Is Not a Firewall: four coding agents, one rules file, four boundaries",
-   "upvotes": 1
+   "upvotes": 2
   },
   {
    "arxiv": "https://arxiv.org/abs/2611.28231",
@@ -4600,7 +4600,7 @@
    "summary": "Memory benchmarks built on question answering tell an agent which fact to recall. Workplace requests often leave that need implicit: to post an update in the team's channel, an agent must work out which channel from earlier interactions and use it in a tool…",
    "thumb": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.28231.png",
    "title": "Evaluating Memanto on DolphinBench for AI Agents",
-   "upvotes": 4
+   "upvotes": 5
   },
   {
    "arxiv": "https://arxiv.org/abs/2611.25567",
@@ -8802,7 +8802,7 @@
    "summary": "After a large language model (LLM) agent generates an artifact, users often send edit requests for it. This paper studies whether an LLM can anticipate these requests before they are sent. Such anticipation is useful in practice because it reduces the effort…",
    "thumb": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.21155.png",
    "title": "Edit Recommendation: Can LLMs Anticipate Edit Requests from Users, and When?",
-   "upvotes": 3
+   "upvotes": 4
   },
   {
    "arxiv": "https://arxiv.org/abs/2611.21056",
@@ -8830,7 +8830,7 @@
    "summary": "Recent self-improving coding agents have achieved strong benchmark performance by iteratively modifying their own executable implementations. A common pattern uses downstream task-derived evidence to decide which candidates or lineages continue evolving…",
    "thumb": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.21056.png",
    "title": "Evaluation-Free Recursive Self-Improvement for Coding Agents",
-   "upvotes": 5
+   "upvotes": 6
   },
   {
    "arxiv": "https://arxiv.org/abs/2611.20844",
@@ -8858,7 +8858,7 @@
    "summary": "Benchmarks judge language-model agents mainly by whether they reach the correct final state, not by how they got there. Endpoint scoring cannot separate an agent that retrieved exactly the evidence a decision required from one that read most of the…",
    "thumb": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.20844.png",
    "title": "DetourBench: Trajectory-Level Evaluation of Interactive Agents with Exact Minimum-Action Bounds",
-   "upvotes": 2
+   "upvotes": 3
   },
   {
    "arxiv": "https://arxiv.org/abs/2611.19771",
@@ -13270,224 +13270,6 @@
    "thumb": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.12164.png",
    "title": "Let the Fixer Decide: Training a Code Localizer from the Fixer's Likelihood",
    "upvotes": 51
-  },
-  {
-   "arxiv": "https://arxiv.org/abs/2611.11558",
-   "authors": [
-    "InfraRSI Team",
-    "Yuchuan Tian",
-    "Haocheng Mei",
-    "Ye Yuan",
-    "Chao Xu",
-    "Boxun Li"
-   ],
-   "comments": 5,
-   "date": "2026-11-08T13:59:37+00:00",
-   "github": "https://github.com/TokenRhythm/InfraRSI",
-   "id": "2611.11558",
-   "link": "https://huggingface.co/papers/2611.11558",
-   "linked": {
-    "datasets": 0,
-    "models": 0,
-    "spaces": 0,
-    "top_datasets": [],
-    "top_models": []
-   },
-   "n_authors": 11,
-   "summary": "While Recursive Self-Improvement (RSI) accelerates isolated algorithm and kernel synthesis, distributed LLM training depends on tightly coupled launch settings, operator kernels, and communication schedules, where single edits often hit out-of-memory (OOM)…",
-   "thumb": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.11558.png",
-   "title": "InfraRSI: Harnessing Recursive Self-Improvement for Training Infrastructure",
-   "upvotes": 27
-  },
-  {
-   "arxiv": "https://arxiv.org/abs/2611.11344",
-   "authors": [
-    "Chentao Cao",
-    "Zhanke Zhou",
-    "Sangni Duan",
-    "Bo Han",
-    "Hang Li"
-   ],
-   "comments": 1,
-   "date": "2026-11-07T19:00:00+00:00",
-   "github": "https://github.com/tmlr-group/Spatial-Harness",
-   "id": "2611.11344",
-   "link": "https://huggingface.co/papers/2611.11344",
-   "linked": {
-    "datasets": 0,
-    "models": 0,
-    "spaces": 0,
-    "top_datasets": [],
-    "top_models": []
-   },
-   "n_authors": 5,
-   "summary": "Spatial reasoning requires understanding how objects and observers are arranged in a scene and how their relations change with viewpoint or movement. Vision-language models (VLMs) typically perform both steps through model-internal reasoning, forming an…",
-   "thumb": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.11344.png",
-   "title": "Spatial Harness: Grounding Spatial Reasoning in Executable World States with Physics Engines",
-   "upvotes": 1
-  },
-  {
-   "arxiv": "https://arxiv.org/abs/2611.11450",
-   "authors": [
-    "Cong Yu",
-    "Ziting Wang",
-    "Songlin Jiang",
-    "Sitong Zhang",
-    "Chengliang Chai",
-    "Youhe Jiang"
-   ],
-   "comments": 5,
-   "date": "2026-11-07T19:00:00+00:00",
-   "github": "https://github.com/benyucong/train-inference-mismatch-opd",
-   "id": "2611.11450",
-   "link": "https://huggingface.co/papers/2611.11450",
-   "linked": {
-    "datasets": 0,
-    "models": 0,
-    "spaces": 0,
-    "top_datasets": [],
-    "top_models": []
-   },
-   "n_authors": 8,
-   "summary": "On-policy distillation (OPD) trains a student language model on its own responses, guided by a fixed teacher. Generating these responses is expensive, so systems use quantized inference and asynchronous rollouts to reduce the cost. Both, however, introduce…",
-   "thumb": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.11450.png",
-   "title": "How Much Training-Inference Mismatch Can On-Policy Distillation Tolerate?",
-   "upvotes": 8
-  },
-  {
-   "arxiv": "https://arxiv.org/abs/2611.13001",
-   "authors": [
-    "Yuanrui Wang",
-    "Kaifang Li",
-    "Xuanyue Li",
-    "Ziyun Li",
-    "Yan Lu",
-    "Xingxuan Zhang"
-   ],
-   "comments": 7,
-   "date": "2026-11-07T19:00:00+00:00",
-   "github": "https://github.com/limix-ldm-ai/OTBench",
-   "id": "2611.13001",
-   "link": "https://huggingface.co/papers/2611.13001",
-   "linked": {
-    "datasets": 0,
-    "models": 0,
-    "spaces": 0,
-    "top_datasets": [],
-    "top_models": []
-   },
-   "n_authors": 7,
-   "summary": "Generation, imputation, and prediction query different aspects of the same tabular distribution, but are usually evaluated separately. This leaves unclear which capabilities they share, how their training objectives interact, and whether one model can perform…",
-   "thumb": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.13001.png",
-   "title": "One Table, Many Queries: Benchmarking Generalist Tabular Models Across Generation, Imputation, and Prediction",
-   "upvotes": 40
-  },
-  {
-   "arxiv": "https://arxiv.org/abs/2611.13004",
-   "authors": [
-    "Xu Huang",
-    "Ye Huang",
-    "Xiaotong Li",
-    "Zhengrong Yue",
-    "Jialv Zou",
-    "Minhao Jing"
-   ],
-   "comments": 3,
-   "date": "2026-11-07T19:00:00+00:00",
-   "github": "https://github.com/DAGroup-PKU/G-STAR",
-   "id": "2611.13004",
-   "link": "https://huggingface.co/papers/2611.13004",
-   "linked": {
-    "datasets": 0,
-    "models": 0,
-    "spaces": 0,
-    "top_datasets": [],
-    "top_models": []
-   },
-   "n_authors": 11,
-   "summary": "Discrete autoregressive models offer a scalable framework for image generation. However, they face a fundamental trade-off: long token sequences preserve representation quality but slow generation, while aggressive spatial compression reduces representation…",
-   "thumb": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.13004.png",
-   "title": "G-STAR: Group-Scaled Token Capacity for Deeply Compressed Autoregressive Generation",
-   "upvotes": 45
-  },
-  {
-   "arxiv": "https://arxiv.org/abs/2611.11531",
-   "authors": [
-    "Ambroise Odonnat",
-    "Theo Gnassounou",
-    "Laetitia Chapel",
-    "Romain Tavenard",
-    "Ievgen Redko"
-   ],
-   "comments": 4,
-   "date": "2026-11-07T19:00:00+00:00",
-   "github": "https://github.com/ambroiseodt/waldo",
-   "id": "2611.11531",
-   "link": "https://huggingface.co/papers/2611.11531",
-   "linked": {
-    "datasets": 0,
-    "models": 0,
-    "spaces": 0,
-    "top_datasets": [],
-    "top_models": []
-   },
-   "n_authors": 5,
-   "summary": "Which representation should be probed in a transformer-based foundation model? Recent work shows that the standard practice of probing the final layer is often suboptimal, as intermediate layers can provide better features. Yet, representations are still…",
-   "thumb": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.11531.png",
-   "title": "Probing Transformer Representations Layer by Layer, Module by Module",
-   "upvotes": 4
-  },
-  {
-   "arxiv": "https://arxiv.org/abs/2611.11657",
-   "authors": [
-    "Renee Jia",
-    "Di Mu",
-    "Yao Yu",
-    "Tianrui Liu"
-   ],
-   "comments": 2,
-   "date": "2026-11-07T19:00:00+00:00",
-   "github": "https://github.com/renee-jia/trading-bot",
-   "id": "2611.11657",
-   "link": "https://huggingface.co/papers/2611.11657",
-   "linked": {
-    "datasets": 0,
-    "models": 0,
-    "spaces": 0,
-    "top_datasets": [],
-    "top_models": []
-   },
-   "n_authors": 4,
-   "summary": "We built a hybrid multi-agent trading system that combines large language model (LLM) analysts with momentum-based portfolio construction and rule-based execution. Company-news and macroeconomic agents return structured reports to a coordinator that sets…",
-   "thumb": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.11657.png",
-   "title": "Inside the Trading Loop: Markets, Models, and Moves with LLM Agents",
-   "upvotes": 1
-  },
-  {
-   "arxiv": "https://arxiv.org/abs/2611.11318",
-   "authors": [
-    "Minseo Yoon",
-    "Minseong Bae",
-    "Sojin Lee",
-    "Hyunwoo J. Kim"
-   ],
-   "comments": 1,
-   "date": "2026-11-07T19:00:00+00:00",
-   "github": "https://github.com/yms020615/PROLA",
-   "id": "2611.11318",
-   "link": "https://huggingface.co/papers/2611.11318",
-   "linked": {
-    "datasets": 0,
-    "models": 0,
-    "spaces": 0,
-    "top_datasets": [],
-    "top_models": []
-   },
-   "n_authors": 4,
-   "summary": "High-resolution weather prediction is important for resolving local atmospheric patterns missed by coarse global forecasts. Large pretrained weather backbones have improved global forecasting, but adapting them to produce future high-resolution fields from…",
-   "thumb": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.11318.png",
-   "title": "PROLA: Principal-Orthogonal Low-rank Adaptation for Predictive Spatiotemporal Weather Downscaling",
-   "upvotes": 27
   }
  ],
  "source": "Hugging Face Daily Papers",
