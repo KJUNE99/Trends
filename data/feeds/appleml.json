@@ -1,7 +1,35 @@
 {
- "fetched_at": "2026-12-03T07:32:00.576703+00:00",
+ "fetched_at": "2026-12-04T14:55:38.419732+00:00",
  "group": "lab",
  "items": [
+  {
+   "date": "2026-12-03T00:00:00+00:00",
+   "image": null,
+   "link": "https://machinelearning.apple.com/research/hypertransport-amortized-conditioning",
+   "summary": "As foundation models grow in capability, the ability to efficiently and reliably control their behavior becomes critical. Fine-tuning these models can be costly, and while prompting can be practical for controllability…",
+   "title": "HyperTransport: Amortized Conditioning of T2I Generative Models"
+  },
+  {
+   "date": "2026-12-03T00:00:00+00:00",
+   "image": null,
+   "link": "https://machinelearning.apple.com/research/fastframes-video-generation",
+   "summary": "Autoregressive video diffusion models generate frames based on new observations and inputs, making them a promising medium for interactive visual experiences. However, existing models can be orders of magnitude too slow…",
+   "title": "FastFrames: Video Generation at Interactive Latency"
+  },
+  {
+   "date": "2026-12-03T00:00:00+00:00",
+   "image": null,
+   "link": "https://machinelearning.apple.com/research/optimal-hypothesis-selection",
+   "summary": "In hypothesis selection we are given n distributions q_1, …, q_n on a countable domain X and samples from an unknown distribution p. The goal is a distribution q with TV(p, q) ≤ α min_i TV(p, q_i) + ε. The factor α = 2…",
+   "title": "Statistically Optimal and Near Linear Time Hypothesis Selection"
+  },
+  {
+   "date": "2026-12-03T00:00:00+00:00",
+   "image": null,
+   "link": "https://machinelearning.apple.com/research/informative-point-selection",
+   "summary": "A small set of point prompts can connect language-based localization to pixel-level segmentation, but its usefulness depends on which points are selected. A coarse bounding box may include distractors and background…",
+   "title": "Points That Matter: Informative Point Selection for Training-Free Referring Segmentation"
+  },
   {
    "date": "2026-11-30T00:00:00+00:00",
    "image": null,
@@ -197,13 +225,6 @@
    "link": "https://machinelearning.apple.com/research/rised-multi-environment-selection",
    "summary": "Training a single LLM agent jointly across diverse interactive environments has attracted increasing attention as a route to generalist agents. Existing curriculum and data-selection strategies often allocate training…",
    "title": "RISED: Rubrics for Agentic Multi-Environment Selection and Self-Distillation"
-  },
-  {
-   "date": "2026-10-05T00:00:00+00:00",
-   "image": null,
-   "link": "https://machinelearning.apple.com/research/ontological-boundary-negotiation",
-   "summary": "Designed artifacts are ontological, shaping, and at times limiting, what becomes possible or imaginable. One path toward mitigating such foreclosures is giving people power over how systems are designed and built…",
-   "title": "Negotiating Ontological Boundaries in User-Authored Personal Sensing Systems"
   }
  ],
  "name": "Apple ML",

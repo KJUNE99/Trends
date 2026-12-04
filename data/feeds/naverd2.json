@@ -1,7 +1,14 @@
 {
- "fetched_at": "2026-12-03T07:32:00.576703+00:00",
+ "fetched_at": "2026-12-04T14:55:38.419732+00:00",
  "group": "eng",
  "items": [
+  {
+   "date": "2026-12-04T05:25:14+00:00",
+   "image": "https://d2-serving.pstatic.net/v1/images?objectPath=d2%2FEDITOR%2F2026%2Fhelloworld-202611-%EB%82%A8%EA%B2%BD%EC%99%84%2Ffiles%2Fd1-warmup-timing.svg",
+   "link": "https://d2.naver.com/helloworld/9583491",
+   "summary": "AI 모델을 학습하거나 서빙할 때는 가중치와 학습 데이터를 공유 파일 시스템 하나에 올려 두고, 여러 GPU 노드가 같은 데이터를 동시에 읽는 구성이 일반적입니다. JuiceFS처럼 오브젝트 스토리지를 백엔드로 쓰는 파일 시스템은 이런 구성에 잘 맞습니다. 데이터는 오브젝트 스토리지에 한 벌만 있고, 각 노드가 그것을 마운트해서 함께 읽습니다. 네이버에서 JuiceFS를 도입한 과정은 AI…",
+   "title": "JuiceFS P2P 워밍업 - GPU 노드들이 캐시를 서로 나눠 채우게 하기"
+  },
   {
    "date": "2026-12-02T05:47:55+00:00",
    "image": "https://d2-serving.pstatic.net/v1/images?objectPath=d2/SMART_EDITOR/2026/11/04/4fcbc6ea-728f-4b18-8965-49c5b06a7630.gif/",
