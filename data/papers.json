@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-05T15:41:32.293216+00:00",
+ "fetched_at": "2026-12-06T15:43:07.397249+00:00",
  "items": [
   {
    "arxiv": "https://arxiv.org/abs/2612.05100",
@@ -93,7 +93,7 @@
     "Sungsu Hur",
     "Bohyung Han"
    ],
-   "comments": 1,
+   "comments": 2,
    "date": "2026-12-02T19:00:00+00:00",
    "github": "https://github.com/Hleephilip/ProbFormer_public",
    "id": "2612.05810",
@@ -109,7 +109,7 @@
    "summary": "Transformers process information through deterministic token representations, leaving their associated uncertainty implicit. We introduce Probabilistic Transformers (ProbFormer), which explicitly represent and propagate token-level uncertainty without…",
    "thumb": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.05810.png",
    "title": "Probabilistic Transformers for Generative Models",
-   "upvotes": 13
+   "upvotes": 14
   },
   {
    "arxiv": "https://arxiv.org/abs/2612.06003",
@@ -127,20 +127,20 @@
    "link": "https://huggingface.co/papers/2612.06003",
    "linked": {
     "datasets": 0,
-    "models": 5,
+    "models": 6,
     "spaces": 3,
     "top_datasets": [],
     "top_models": [
      "black-forest-labs/flung-8b",
-     "Xylolabs/flung-8b-MLX-8bit",
-     "Xylolabs/flung-8b-MLX-4bit"
+     "luvette/flung-8b-abliterated",
+     "Xylolabs/flung-8b-MLX-8bit"
     ]
    },
    "n_authors": 5,
    "summary": "We give a scalable recipe for training language flow models from scratch, geared toward the discrete nature of language and guided by an analysis of the noise level at which a token becomes decodable from its noisy embedding. With this recipe, we train FLUNG…",
    "thumb": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.06003.png",
    "title": "Towards Training Your Language Flow Model from Scratch",
-   "upvotes": 6
+   "upvotes": 7
   },
   {
    "arxiv": "https://arxiv.org/abs/2611.40308",
@@ -168,7 +168,7 @@
    "summary": "Consensus-based test-time reinforcement learning adapts vision-language models on unlabeled test data by rewarding agreement among sampled answers. Yet responses with the same final answer can differ in their reliance on visual evidence: some draw on the…",
    "thumb": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.40308.png",
    "title": "Same Answer, Different Evidence: Visual Dependence Rewards for Test-Time Reinforcement Learning",
-   "upvotes": 2
+   "upvotes": 3
   },
   {
    "arxiv": "https://arxiv.org/abs/2612.05462",
@@ -184,7 +184,7 @@
    "linked": {
     "datasets": 1,
     "models": 0,
-    "spaces": 0,
+    "spaces": 1,
     "top_datasets": [
      "securagenai/pqc-tls-benchmark-dataset"
     ],
@@ -230,7 +230,7 @@
     "Felice Dell'Orletta",
     "Giulia Venturi"
    ],
-   "comments": 1,
+   "comments": 2,
    "date": "2026-12-02T19:00:00+00:00",
    "github": "https://github.com/michelepapucci/simple-score",
    "id": "2612.06254",
@@ -262,7 +262,7 @@
     "Yuxiang Zhou",
     "Ziyan He"
    ],
-   "comments": 1,
+   "comments": 2,
    "date": "2026-12-02T19:00:00+00:00",
    "github": "https://github.com/Sage-PhysicalAI/SageVLA-A-series",
    "id": "2612.06090",
@@ -292,7 +292,7 @@
     "Tomer Borreda",
     "Or Litany"
    ],
-   "comments": 1,
+   "comments": 2,
    "date": "2026-12-02T19:00:00+00:00",
    "github": "https://github.com/RadGB/RadGB",
    "id": "2612.05501",
@@ -310,7 +310,7 @@
    "summary": "Generative simulators for driving produce mostly camera video, leaving out radar, which measures range and radial velocity directly, even in darkness and glare, where cameras degrade. Existing radar generators derive radar from camera or LiDAR data, so a…",
    "thumb": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.05501.png",
    "title": "RadGB: Joint Radar-RGB Driving Video Generation, Rain or Shine",
-   "upvotes": 14
+   "upvotes": 15
   },
   {
    "arxiv": "https://arxiv.org/abs/2612.02329",
@@ -380,7 +380,7 @@
     "Kfir Aberman",
     "Hadar Averbuch-Elor"
    ],
-   "comments": 2,
+   "comments": 5,
    "date": "2026-12-02T19:00:00+00:00",
    "github": null,
    "id": "2612.06310",
@@ -396,7 +396,7 @@
    "summary": "Modern video editing models are typically built upon pretrained video generation models, inheriting their substantial computational demands while introducing additional overhead to process the source video. This creates a paradoxical compute regime: editing…",
    "thumb": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.06310.png",
    "title": "Divide and Accelerate: Exploiting Source-Target Asymmetry for Efficient Video Editing",
-   "upvotes": 32
+   "upvotes": 35
   },
   {
    "arxiv": "https://arxiv.org/abs/2612.06298",
@@ -408,7 +408,7 @@
     "Zijian Zhou",
     "Jason Li"
    ],
-   "comments": 1,
+   "comments": 2,
    "date": "2026-12-02T19:00:00+00:00",
    "github": "https://github.com/viiika/DDMD-V",
    "id": "2612.06298",
@@ -454,7 +454,7 @@
    "summary": "Tool-using agents run multi-step workflows under varying risk tolerances, yet existing monitors couple context handling with verdict generation: growing or truncated transcripts drop early constraints and raise false alarms, while slow autoregressive decoding…",
    "thumb": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.06137.png",
    "title": "Signals, Not Verdicts: Stateful Runtime Protection for Tool-Using Agents",
-   "upvotes": 37
+   "upvotes": 39
   },
   {
    "arxiv": "https://arxiv.org/abs/2612.05233",
@@ -481,7 +481,7 @@
    "summary": "Continual learning systems are built to last, but their base models are not. As Multimodal Large Language Models improve, deployed systems must transfer acquired capabilities to new models without original task data. We introduce a new Continual Learning (CL)…",
    "thumb": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.05233.png",
    "title": "Compatible Multimodal Continual Learning Across Model Upgrades",
-   "upvotes": 17
+   "upvotes": 19
   },
   {
    "arxiv": "https://arxiv.org/abs/2612.05524",
@@ -501,7 +501,7 @@
    "linked": {
     "datasets": 1,
     "models": 1,
-    "spaces": 0,
+    "spaces": 1,
     "top_datasets": [
      "dc-ai/AnyFlow2-Dataset"
     ],
@@ -513,7 +513,7 @@
    "summary": "Joint trajectory and distribution distillation aims to preserve teacher dynamics and diversity while correcting distributional drift in few-step diffusion models. However, prior joint distillation methods such as AnyFlow still suffer from diversity loss. We…",
    "thumb": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.05524.png",
    "title": "AnyFlow 2.0: Large-Scale Video Diffusion Distillation with Distributional Trajectory Regression",
-   "upvotes": 48
+   "upvotes": 50
   },
   {
    "arxiv": "https://arxiv.org/abs/2612.06302",
@@ -524,7 +524,7 @@
     "Daniel Cohen-Or",
     "Or Patashnik"
    ],
-   "comments": 2,
+   "comments": 3,
    "date": "2026-12-02T19:00:00+00:00",
    "github": null,
    "id": "2612.06302",
@@ -540,7 +540,7 @@
    "summary": "Creativity is commonly understood as the production of content that is both novel and meaningful. While existing diffusion models can synthesize images that appear to generalize beyond the training data, their creative capacity remains limited. In this paper…",
    "thumb": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.06302.png",
    "title": "Self-Reinforcing Creativity in Diffusion Generative Models",
-   "upvotes": 4
+   "upvotes": 5
   },
   {
    "arxiv": "https://arxiv.org/abs/2612.05210",
@@ -580,7 +580,7 @@
     "Bowen Wen",
     "Ryo Hachiuma"
    ],
-   "comments": 2,
+   "comments": 3,
    "date": "2026-12-02T19:00:00+00:00",
    "github": null,
    "id": "2612.06322",
@@ -596,7 +596,7 @@
    "summary": "AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate results, and adapt their strategies rather than following a fixed procedure. We explore this capability in geometric perception, the recovery of…",
    "thumb": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.06322.png",
    "title": "Agentic Geometric Perception",
-   "upvotes": 76
+   "upvotes": 79
   },
   {
    "arxiv": "https://arxiv.org/abs/2612.06293",
@@ -650,7 +650,7 @@
    "summary": "Embodied agents must acquire and interpret visual evidence to act reliably in changing environments. While perception and spatial tools can supply such evidence, effective use requires learning when to invoke them, how to combine their outputs, and how to…",
    "thumb": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.05163.png",
    "title": "From Visual Questions to Execution: Learning Embodied Agents via Evidence-Grounded Agentic Post-Training",
-   "upvotes": 39
+   "upvotes": 41
   },
   {
    "arxiv": "https://arxiv.org/abs/2612.04814",
@@ -916,7 +916,7 @@
     "Ji Zhu",
     "Hao Liao"
    ],
-   "comments": 1,
+   "comments": 2,
    "date": "2026-12-02T19:00:00+00:00",
    "github": null,
    "id": "2612.04936",
@@ -932,7 +932,7 @@
    "summary": "Autonomous research is attracting growing interest, with promising progress toward accelerating scientific discovery and AI research and development. However, current systems can stagnate in local exploration and produce hallucinated or insufficiently…",
    "thumb": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.04936.png",
    "title": "Copanion: Towards a Trustworthy Autonomous Research Agent",
-   "upvotes": 1
+   "upvotes": 2
   },
   {
    "arxiv": "https://arxiv.org/abs/2612.06280",
@@ -974,7 +974,7 @@
     "Sisong Bei",
     "Xinyu Gong"
    ],
-   "comments": 2,
+   "comments": 4,
    "date": "2026-12-02T19:00:00+00:00",
    "github": "https://github.com/phai-lab/ViewNext",
    "id": "2612.06207",
@@ -992,7 +992,7 @@
    "summary": "Pretrained video diffusion models offer strong priors for novel view synthesis (NVS), yet existing adaptations either depend on explicit 3D geometry or apply invasive conditioning that alters the backbone's native representations. In this work, we revisit how…",
    "thumb": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.06207.png",
    "title": "Diffusion-Based View Synthesis Revisited",
-   "upvotes": 6
+   "upvotes": 7
   },
   {
    "arxiv": "https://arxiv.org/abs/2612.04874",
@@ -1026,7 +1026,7 @@
    "summary": "Terminal agents are commonly post-trained with reinforcement learning (RL), using automated tests to reward task completion. However, agents can learn to pass these verifiers without completing the intended task, a failure mode known as reward hacking that…",
    "thumb": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.04874.png",
    "title": "TMin: Efficiently Post-Training Terminal Agents Enables Studying Reward Hacking with Academic Compute",
-   "upvotes": 9
+   "upvotes": 10
   },
   {
    "arxiv": "https://arxiv.org/abs/2612.06161",
@@ -1035,7 +1035,7 @@
     "Alex L. Zhang",
     "Seth Karten"
    ],
-   "comments": 1,
+   "comments": 2,
    "date": "2026-12-02T19:00:00+00:00",
    "github": null,
    "id": "2612.06161",
@@ -1051,7 +1051,7 @@
    "summary": "NetHack remains a challenging benchmark for long-horizon decision-making despite extensive research employing reinforcement learning, imitation learning, and language-model agents. A substantial difficulty in NetHack derives from the lack of infrastructure…",
    "thumb": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.06161.png",
    "title": "NetHack+: A Configurable Environment for Long-Horizon Agent Research",
-   "upvotes": 5
+   "upvotes": 6
   },
   {
    "arxiv": "https://arxiv.org/abs/2612.04362",
@@ -1639,7 +1639,7 @@
    "authors": [
     "Mark Marosi"
    ],
-   "comments": 1,
+   "comments": 2,
    "date": "2026-12-01T19:00:00+00:00",
    "github": null,
    "id": "2612.04520",
@@ -1794,8 +1794,8 @@
      "Feng613/MASS-EX"
     ],
     "top_models": [
-     "Feng613/SleepVLM-3B-W4A16",
      "Feng613/SleepVLM-3B",
+     "Feng613/SleepVLM-3B-W4A16",
      "Feng613/SleepVLM-0.8B"
     ]
    },
@@ -1832,7 +1832,7 @@
    "summary": "Sentence embeddings represent meaning as a single fixed-size vector, regardless of the complexity of the input sentence. This design compresses all propositional structure into a single point, losing part of the internal structure of the sentence in the…",
    "thumb": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.04123.png",
    "title": "Variable-size Discovery and Representation of Atomic Propositions",
-   "upvotes": 8
+   "upvotes": 9
   },
   {
    "arxiv": "https://arxiv.org/abs/2612.01173",
@@ -2187,7 +2187,7 @@
     "top_models": [
      "LumineResearch/Lumine2",
      "LumineResearch/Lumine2-EN",
-     "sho0501/Lumine2-EN-W4A16"
+     "sho0501/Lumine2-EN-4bit-W4A16"
     ]
    },
    "n_authors": 17,
@@ -2203,7 +2203,7 @@
     "Kevin Rösch",
     "Christoph Stiller"
    ],
-   "comments": 2,
+   "comments": 3,
    "date": "2026-11-30T19:00:00+00:00",
    "github": "https://github.com/w-poh/geosplit-navsim",
    "id": "2611.28177",
@@ -2219,7 +2219,7 @@
    "summary": "In NAVSIMv1, the standard benchmark for end-to-end driving, 89.6% of the test scenes lie within 4m of a training scene. We show that this geographic overlap inflates the reported scores. We propose a geographically disjoint split of NAVSIMv1 and an evaluation…",
    "thumb": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.28177.png",
    "title": "Don't Test Where You Trained: Geographic Overlap Inflates End-to-End Driving Scores",
-   "upvotes": 0
+   "upvotes": 1
   },
   {
    "arxiv": "https://arxiv.org/abs/2612.04415",
@@ -3124,7 +3124,7 @@
     "Hongming Chen",
     "Wenxuan Song"
    ],
-   "comments": 1,
+   "comments": 2,
    "date": "2026-11-29T19:00:00+00:00",
    "github": "https://github.com/Skywalker-yqz/ZoomLynx",
    "id": "2611.40816",
@@ -3156,7 +3156,7 @@
     "Tianxing Chen",
     "Siqiao Huang"
    ],
-   "comments": 1,
+   "comments": 2,
    "date": "2026-11-29T19:00:00+00:00",
    "github": "https://github.com/Skywalker-yqz/CodingDINO",
    "id": "2611.40817",
@@ -3174,7 +3174,7 @@
    "summary": "Representations matter. Frontier LLMs increasingly solve complex tasks by writing and executing code, raising the question of how visual inputs can be represented in the same medium. Reconstructing images and videos as executable programs makes appearance…",
    "thumb": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.40817.png",
    "title": "CodingDINO: Learning to Represent What We See as Code with Agentic Reinforcement Learning",
-   "upvotes": 21
+   "upvotes": 22
   },
   {
    "arxiv": "https://arxiv.org/abs/2611.41695",
@@ -3186,7 +3186,7 @@
     "Liang Fan",
     "Rongxin Gao"
    ],
-   "comments": 2,
+   "comments": 3,
    "date": "2026-11-29T19:00:00+00:00",
    "github": "https://github.com/RunyuChen/Dynamics-Claw",
    "id": "2611.41695",
@@ -3211,7 +3211,7 @@
     "Noah Provenzano",
     "Tu Vu"
    ],
-   "comments": 1,
+   "comments": 2,
    "date": "2026-11-29T19:00:00+00:00",
    "github": "https://github.com/Rituraj003/SkillVec",
    "id": "2612.02295",
@@ -3227,7 +3227,7 @@
    "summary": "General-purpose LLM agents are increasingly expected to perform complex tasks that necessitate combining multiple specialized capabilities, which may be learned independently. While parameter-efficient adaptation methods such as LoRA offer a practical way to…",
    "thumb": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.02295.png",
    "title": "SkillVec: Extracting Composable Skills via Weight-Space Editing",
-   "upvotes": 1
+   "upvotes": 2
   },
   {
    "arxiv": "https://arxiv.org/abs/2611.39519",
@@ -3667,7 +3667,7 @@
    "summary": "Robots, drones and web agents act by pointing, yet vision-language models (VLMs) point by generating coordinate tokens one at a time: each point costs a chain of dependent forward passes, and its token probabilities are only a rough guide to whether it is…",
    "thumb": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.38866.png",
    "title": "Small Vision-Language Models Are Fast Self-Checking Pointing Decision Models",
-   "upvotes": 11
+   "upvotes": 13
   },
   {
    "arxiv": "https://arxiv.org/abs/2611.37526",
@@ -14840,367 +14840,6 @@
    "thumb": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.20844.png",
    "title": "DetourBench: Trajectory-Level Evaluation of Interactive Agents with Exact Minimum-Action Bounds",
    "upvotes": 3
-  },
-  {
-   "arxiv": "https://arxiv.org/abs/2611.19771",
-   "authors": [
-    "Jiarui Dong",
-    "Zhiheng Liang",
-    "Yanjun Li",
-    "Zeyu Zhang",
-    "Heejeong Nam",
-    "Haoyu Chen"
-   ],
-   "comments": 2,
-   "date": "2026-11-14T19:00:00+00:00",
-   "github": "https://github.com/AIGeeksGroup/JEPA4R",
-   "id": "2611.19771",
-   "link": "https://huggingface.co/papers/2611.19771",
-   "linked": {
-    "datasets": 0,
-    "models": 1,
-    "spaces": 0,
-    "top_datasets": [],
-    "top_models": [
-     "AIGeeksGroup/JEPA4R"
-    ]
-   },
-   "n_authors": 7,
-   "summary": "Joint-embedding predictive architecture (JEPA) world models predict future embeddings instead of pixels and plan in latent space. Two challenges remain: 2D images leave the metric geometry that manipulation acts on implicit and entangled with appearance, and…",
-   "thumb": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.19771.png",
-   "title": "JEPA4R: Embodied JEPA World Models with 4D Point Planning",
-   "upvotes": 5
-  },
-  {
-   "arxiv": "https://arxiv.org/abs/2611.17110",
-   "authors": [
-    "Jiachun Jin",
-    "Zetong Zhou",
-    "Haonan Wang",
-    "Zhijie Deng"
-   ],
-   "comments": 1,
-   "date": "2026-11-14T19:00:00+00:00",
-   "github": null,
-   "id": "2611.17110",
-   "link": "https://huggingface.co/papers/2611.17110",
-   "linked": {
-    "datasets": 0,
-    "models": 0,
-    "spaces": 0,
-    "top_datasets": [],
-    "top_models": []
-   },
-   "n_authors": 4,
-   "summary": "Embodied foundation models hinge on diverse robot interaction data, which are costly to collect. Egocentric human videos offer a complementary source of experience, and latent action models (LAMs) provide a popular means of leveraging these videos for policy…",
-   "thumb": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.17110.png",
-   "title": "SALA: Semantically Aligned Latent Actions Enable Dual-Axis Scaling of Embodied Foundation Models",
-   "upvotes": 13
-  },
-  {
-   "arxiv": "https://arxiv.org/abs/2611.20148",
-   "authors": [
-    "Quy-Anh Dang",
-    "Chris Ngo"
-   ],
-   "comments": 2,
-   "date": "2026-11-14T19:00:00+00:00",
-   "github": "https://github.com/knoveleng/centered-ablation",
-   "id": "2611.20148",
-   "link": "https://huggingface.co/papers/2611.20148",
-   "linked": {
-    "datasets": 0,
-    "models": 0,
-    "spaces": 0,
-    "top_datasets": [],
-    "top_models": []
-   },
-   "n_authors": 2,
-   "summary": "Directional ablation removes a hidden state's component along a \"behaviour direction\" while a language model runs. It is the standard way to switch a behaviour such as refusal off, but it is erratic: on some models it barely fires, on others the text…",
-   "thumb": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.20148.png",
-   "title": "Centered Ablation: Why Last-Layer Directional Ablation Under-Fires or Collapses, and a Closed-Form Fix",
-   "upvotes": 1
-  },
-  {
-   "arxiv": "https://arxiv.org/abs/2611.20218",
-   "authors": [
-    "Xinping Lei",
-    "Minghao Liu",
-    "Ruijie Zhu",
-    "Xiaohui Hu",
-    "Xingqiao Li",
-    "Ao Zhang"
-   ],
-   "comments": 1,
-   "date": "2026-11-14T19:00:00+00:00",
-   "github": "https://github.com/TokenWave-AI/swe-cowork-bench",
-   "id": "2611.20218",
-   "link": "https://huggingface.co/papers/2611.20218",
-   "linked": {
-    "datasets": 1,
-    "models": 0,
-    "spaces": 0,
-    "top_datasets": [
-     "Tokenwave-AI/swe-cowork"
-    ],
-    "top_models": []
-   },
-   "n_authors": 26,
-   "summary": "A coding agent working within a software organization must establish what to build, collaborate with colleagues, and verify what it delivers. We introduce SWE-CoWork, a benchmark comprising 101 development assignments across 101 real repositories, 11…",
-   "thumb": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.20218.png",
-   "title": "SWE-CoWork: Benchmarking Coding Agents as Digital Employees in Organizations",
-   "upvotes": 41
-  },
-  {
-   "arxiv": "https://arxiv.org/abs/2605.09614",
-   "authors": [
-    "Xuan Gong",
-    "Hanbo Huang",
-    "Hao Zheng",
-    "Yiran Zhang",
-    "Wenbin Dai",
-    "Weishu Zhao"
-   ],
-   "comments": 1,
-   "date": "2026-11-14T19:00:00+00:00",
-   "github": "https://github.com/coder-gx/RAPO",
-   "id": "2605.09614",
-   "link": "https://huggingface.co/papers/2605.09614",
-   "linked": {
-    "datasets": 0,
-    "models": 0,
-    "spaces": 0,
-    "top_datasets": [],
-    "top_models": []
-   },
-   "n_authors": 7,
-   "summary": "Long chain-of-thought (CoT) reasoning improves large vision--language models, but visual information often fades during generation, limiting long-horizon multimodal reasoning. Existing methods either re-inject vision at inference or train policies for…",
-   "thumb": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2605.09614.png",
-   "title": "Reflection Anchors for Propagation-Aware Visual Retention in Long-Chain Multimodal Reasoning",
-   "upvotes": 0
-  },
-  {
-   "arxiv": "https://arxiv.org/abs/2611.20192",
-   "authors": [
-    "Luozheng Qin",
-    "Changhai Zhou",
-    "Yiyi Zhou"
-   ],
-   "comments": 1,
-   "date": "2026-11-14T19:00:00+00:00",
-   "github": "https://github.com/Fr0zenCrane/GlyphAtlas",
-   "id": "2611.20192",
-   "link": "https://huggingface.co/papers/2611.20192",
-   "linked": {
-    "datasets": 0,
-    "models": 0,
-    "spaces": 0,
-    "top_datasets": [],
-    "top_models": []
-   },
-   "n_authors": 3,
-   "summary": "Scene text synthesis requires stroke-accurate characters rendered in a specified layout, as well as visual coherence with the surrounding scene. To achieve this, existing methods commonly pre-render the target text at its intended locations to form a glyph…",
-   "thumb": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.20192.png",
-   "title": "GlyphAtlas: Disentangling Stroke Detail from Layout for Scene Text Synthesis",
-   "upvotes": 1
-  },
-  {
-   "arxiv": "https://arxiv.org/abs/2611.19937",
-   "authors": [
-    "Annan Wang",
-    "Yuchen Xie",
-    "Yu Cen",
-    "Leon Liangyu Chen",
-    "Qianyu Julie Zhu",
-    "Xin Li"
-   ],
-   "comments": 3,
-   "date": "2026-11-14T19:00:00+00:00",
-   "github": "https://github.com/allocflow/AllocFlow",
-   "id": "2611.19937",
-   "link": "https://huggingface.co/papers/2611.19937",
-   "linked": {
-    "datasets": 0,
-    "models": 0,
-    "spaces": 0,
-    "top_datasets": [],
-    "top_models": []
-   },
-   "n_authors": 8,
-   "summary": "Real-world portfolio management requires converting noisy market observations into coordinated, simultaneous allocations across multiple assets under shared capital constraints. Advances in forecasting models and alpha discovery help identify opportunities…",
-   "thumb": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.19937.png",
-   "title": "AllocFlow: End-to-End Portfolio Trading Action Generation from Raw Market Data",
-   "upvotes": 64
-  },
-  {
-   "arxiv": "https://arxiv.org/abs/2611.20254",
-   "authors": [
-    "Wenhao Guan",
-    "Jiaxin Ye",
-    "Haitao Li",
-    "Yifan Duan",
-    "Junxi Liu",
-    "Wangjin Zhou"
-   ],
-   "comments": 1,
-   "date": "2026-11-14T19:00:00+00:00",
-   "github": "https://github.com/VoxDance-Lab/VoxMel",
-   "id": "2611.20254",
-   "link": "https://huggingface.co/papers/2611.20254",
-   "linked": {
-    "datasets": 0,
-    "models": 2,
-    "spaces": 2,
-    "top_datasets": [],
-    "top_models": [
-     "VoxDance-Lab/VoxMel-0.6B",
-     "VoxDance-Lab/VoxMel-0.3B"
-    ]
-   },
-   "n_authors": 9,
-   "summary": "Continuous autoregressive TTS relies on an acoustic target that enables stable next-latent modeling while preserving fine-grained acoustic details. While existing approaches employ learned compressed representations (e.g., continuous VAE latents) to render…",
-   "thumb": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.20254.png",
-   "title": "VoxMel TTS Technical Report",
-   "upvotes": 20
-  },
-  {
-   "arxiv": "https://arxiv.org/abs/2611.19857",
-   "authors": [
-    "Jiajun Sun",
-    "Zeyu Zhang",
-    "Zeyu Ren",
-    "Guangfeng Jiang",
-    "Yang Zhao",
-    "Hao Tang"
-   ],
-   "comments": 1,
-   "date": "2026-11-14T19:00:00+00:00",
-   "github": "https://github.com/AIGeeksGroup/PanDWM",
-   "id": "2611.19857",
-   "link": "https://huggingface.co/papers/2611.19857",
-   "linked": {
-    "datasets": 0,
-    "models": 0,
-    "spaces": 0,
-    "top_datasets": [],
-    "top_models": []
-   },
-   "n_authors": 6,
-   "summary": "Driving world models usually generate videos from six pinhole cameras with separate optical centres and small overlaps, and must learn to keep these views consistent. We present PanDWM, which stitches them into one 360^circ panoramic band. Camera boundaries…",
-   "thumb": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.19857.png",
-   "title": "PanDWM: Panoramic 4D Driving World Models",
-   "upvotes": 1
-  },
-  {
-   "arxiv": "https://arxiv.org/abs/2611.17048",
-   "authors": [
-    "Shuhan Li",
-    "Huankang Guan",
-    "Xintong Guo",
-    "Yang Bo",
-    "Yuyang He",
-    "Dunyuan Xu"
-   ],
-   "comments": 1,
-   "date": "2026-11-14T19:00:00+00:00",
-   "github": "https://github.com/aurateam2026/Aura2.0",
-   "id": "2611.17048",
-   "link": "https://huggingface.co/papers/2611.17048",
-   "linked": {
-    "datasets": 0,
-    "models": 2,
-    "spaces": 1,
-    "top_datasets": [],
-    "top_models": [
-     "aurateam/AURA_2",
-     "aurateam/AURA_2_BF8"
-    ]
-   },
-   "n_authors": 18,
-   "summary": "Most AI assistants respond only when prompted, remaining silent even when events in the video stream offer meaningful opportunities for conversation. To move beyond purely user-driven interaction, we present AURA 2.0, a streaming video large language model…",
-   "thumb": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.17048.png",
-   "title": "Beyond Answering: Learning to Speak First and Act in Streaming Video",
-   "upvotes": 32
-  },
-  {
-   "arxiv": "https://arxiv.org/abs/2611.19800",
-   "authors": [
-    "Gaotang Li",
-    "Lingjie Chen",
-    "Chunyuan Deng",
-    "Zhiwei Xu",
-    "Hongzheng Chen",
-    "Christopher De Sa"
-   ],
-   "comments": 2,
-   "date": "2026-11-14T19:00:00+00:00",
-   "github": "https://github.com/GaotangLi/Multi-Branch-Transformer",
-   "id": "2611.19800",
-   "link": "https://huggingface.co/papers/2611.19800",
-   "linked": {
-    "datasets": 1,
-    "models": 0,
-    "spaces": 0,
-    "top_datasets": [
-     "gaotang/MBT-Validation"
-    ],
-    "top_models": []
-   },
-   "n_authors": 9,
-   "summary": "Transformer language models are commonly scaled by making their blocks wider or stacking them deeper. In this work, we explore a complementary path: branching, the parallel composition of full Transformer blocks. We introduce the Multi-Branch Transformer…",
-   "thumb": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.19800.png",
-   "title": "Multi-Branch Transformer",
-   "upvotes": 39
-  },
-  {
-   "arxiv": "https://arxiv.org/abs/2611.20003",
-   "authors": [
-    "Bahaeddin Türkoğlu"
-   ],
-   "comments": 3,
-   "date": "2026-11-14T19:00:00+00:00",
-   "github": "https://github.com/bturkoglu/llm-novelty-exposed",
-   "id": "2611.20003",
-   "link": "https://huggingface.co/papers/2611.20003",
-   "linked": {
-    "datasets": 1,
-    "models": 0,
-    "spaces": 0,
-    "top_datasets": [
-     "bturkoglu/llm-novelty-exposed"
-    ],
-    "top_models": []
-   },
-   "n_authors": 1,
-   "summary": "In 2025 alone, 48 new large language model (LLM) architectures were added to the Hugging Face transformers library, and many of them arrive with a technical report that presents the model as new. What is actually new in these models, and is it tested? We put…",
-   "thumb": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.20003.png",
-   "title": "The novelty exposed: ablation, reproducibility and transparency in 40 technical reports of open-weight large language models (LLMs)",
-   "upvotes": 3
-  },
-  {
-   "arxiv": "https://arxiv.org/abs/2611.20321",
-   "authors": [
-    "Nikolay Dolgov"
-   ],
-   "comments": 2,
-   "date": "2026-11-14T19:00:00+00:00",
-   "github": "https://github.com/lokindoo/spacecraft-pose-estimation",
-   "id": "2611.20321",
-   "link": "https://huggingface.co/papers/2611.20321",
-   "linked": {
-    "datasets": 0,
-    "models": 1,
-    "spaces": 0,
-    "top_datasets": [],
-    "top_models": [
-     "lkid08/spacecraft-pose-estimation"
-    ]
-   },
-   "n_authors": 1,
-   "summary": "Vision-based navigation systems for orbit must be trained almost entirely on synthetic imagery, because real labelled images of a given spacecraft in flight rarely exist. Benchmarks like SPEED+ are built for that situation: the training set comes from a…",
-   "thumb": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.20321.png",
-   "title": "Unreasonable Confidence from Simulator Misspecification: Directional Robustness on the SPEED+ Sim-to-Real Benchmark",
-   "upvotes": 1
   }
  ],
  "source": "Hugging Face Daily Papers",
