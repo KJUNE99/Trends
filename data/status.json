@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-25T13:54:50.802033+00:00",
+ "generated_at": "2026-12-26T13:13:42.834921+00:00",
  "sources": [
   {
    "error": null,
    "group": "papers",
-   "last_success": "2026-12-25T13:54:50.802033+00:00",
+   "last_success": "2026-12-26T13:13:42.834921+00:00",
    "n_fetched": 50,
-   "n_items": 590,
-   "n_linked": 11,
+   "n_items": 582,
+   "n_linked": 16,
    "name": "HF Daily Papers",
    "ok": true,
    "slug": "hf_papers",
@@ -16,7 +16,7 @@
   {
    "error": null,
    "group": "newsletter",
-   "last_success": "2026-12-25T13:54:50.802033+00:00",
+   "last_success": "2026-12-26T13:13:42.834921+00:00",
    "n_fetched": 20,
    "n_items": 11,
    "name": "Interconnects",
@@ -27,7 +27,7 @@
   {
    "error": null,
    "group": "newsletter",
-   "last_success": "2026-12-25T13:54:50.802033+00:00",
+   "last_success": "2026-12-26T13:13:42.834921+00:00",
    "n_fetched": 20,
    "n_items": 5,
    "name": "Ahead of AI",
@@ -44,34 +44,34 @@
    "name": "Import AI",
    "ok": false,
    "slug": "importai",
-   "stale_days": 7
+   "stale_days": 8
   },
   {
    "error": null,
    "group": "lab",
-   "last_success": "2026-12-25T13:54:50.802033+00:00",
+   "last_success": "2026-12-26T13:13:42.834921+00:00",
    "n_fetched": 1492,
-   "n_items": 166,
+   "n_items": 161,
    "name": "OpenAI",
    "ok": true,
    "slug": "openai",
    "stale_days": 0
   },
   {
-   "error": "ParseError: not well-formed (invalid token): line 1, column 0",
+   "error": null,
    "group": "lab",
-   "last_success": "2026-12-23T13:54:14.740645+00:00",
-   "n_fetched": 0,
+   "last_success": "2026-12-26T13:13:42.834921+00:00",
+   "n_fetched": 100,
    "n_items": 29,
    "name": "Google DeepMind",
-   "ok": false,
+   "ok": true,
    "slug": "deepmind",
-   "stale_days": 2
+   "stale_days": 0
   },
   {
    "error": null,
    "group": "lab",
-   "last_success": "2026-12-25T13:54:50.802033+00:00",
+   "last_success": "2026-12-26T13:13:42.834921+00:00",
    "n_fetched": 100,
    "n_items": 22,
    "name": "Google Research",
@@ -82,9 +82,9 @@
   {
    "error": null,
    "group": "lab",
-   "last_success": "2026-12-25T13:54:50.802033+00:00",
+   "last_success": "2026-12-26T13:13:42.834921+00:00",
    "n_fetched": 20,
-   "n_items": 41,
+   "n_items": 40,
    "name": "Google AI",
    "ok": true,
    "slug": "googleai",
@@ -93,7 +93,7 @@
   {
    "error": null,
    "group": "lab",
-   "last_success": "2026-12-25T13:54:50.802033+00:00",
+   "last_success": "2026-12-26T13:13:42.834921+00:00",
    "n_fetched": 10,
    "n_items": 30,
    "name": "Apple ML",
@@ -104,7 +104,7 @@
   {
    "error": null,
    "group": "lab",
-   "last_success": "2026-12-25T13:54:50.802033+00:00",
+   "last_success": "2026-12-26T13:13:42.834921+00:00",
    "n_fetched": 10,
    "n_items": 11,
    "name": "Microsoft Research",
@@ -115,7 +115,7 @@
   {
    "error": null,
    "group": "lab",
-   "last_success": "2026-12-25T13:54:50.802033+00:00",
+   "last_success": "2026-12-26T13:13:42.834921+00:00",
    "n_fetched": 25,
    "n_items": 17,
    "name": "Amazon Science",
@@ -126,9 +126,9 @@
   {
    "error": null,
    "group": "lab",
-   "last_success": "2026-12-25T13:54:50.802033+00:00",
+   "last_success": "2026-12-26T13:13:42.834921+00:00",
    "n_fetched": 100,
-   "n_items": 89,
+   "n_items": 87,
    "name": "NVIDIA Developer",
    "ok": true,
    "slug": "nvidiadev",
@@ -137,7 +137,7 @@
   {
    "error": null,
    "group": "lab",
-   "last_success": "2026-12-25T13:54:50.802033+00:00",
+   "last_success": "2026-12-26T13:13:42.834921+00:00",
    "n_fetched": 18,
    "n_items": 60,
    "name": "NVIDIA Blog",
@@ -148,7 +148,7 @@
   {
    "error": null,
    "group": "lab",
-   "last_success": "2026-12-25T13:54:50.802033+00:00",
+   "last_success": "2026-12-26T13:13:42.834921+00:00",
    "n_fetched": 100,
    "n_items": 91,
    "name": "Hugging Face",
@@ -159,9 +159,9 @@
   {
    "error": null,
    "group": "eng",
-   "last_success": "2026-12-25T13:54:50.802033+00:00",
+   "last_success": "2026-12-26T13:13:42.834921+00:00",
    "n_fetched": 9,
-   "n_items": 23,
+   "n_items": 22,
    "name": "Meta Engineering",
    "ok": true,
    "slug": "metaeng",
@@ -170,9 +170,9 @@
   {
    "error": null,
    "group": "eng",
-   "last_success": "2026-12-25T13:54:50.802033+00:00",
+   "last_success": "2026-12-26T13:13:42.834921+00:00",
    "n_fetched": 10,
-   "n_items": 11,
+   "n_items": 9,
    "name": "Netflix Tech",
    "ok": true,
    "slug": "netflixtech",
@@ -181,7 +181,7 @@
   {
    "error": null,
    "group": "eng",
-   "last_success": "2026-12-25T13:54:50.802033+00:00",
+   "last_success": "2026-12-26T13:13:42.834921+00:00",
    "n_fetched": 10,
    "n_items": 13,
    "name": "Kakao Tech",
@@ -192,7 +192,7 @@
   {
    "error": null,
    "group": "eng",
-   "last_success": "2026-12-25T13:54:50.802033+00:00",
+   "last_success": "2026-12-26T13:13:42.834921+00:00",
    "n_fetched": 20,
    "n_items": 50,
    "name": "NAVER D2",
@@ -203,14 +203,14 @@
   {
    "error": null,
    "group": "eng",
-   "last_success": "2026-12-25T13:54:50.802033+00:00",
+   "last_success": "2026-12-26T13:13:42.834921+00:00",
    "n_fetched": 50,
-   "n_items": 5,
+   "n_items": 4,
    "name": "LY Tech",
    "ok": true,
    "slug": "lytech",
    "stale_days": 0
   }
  ],
- "took_seconds": 3.5
+ "took_seconds": 3.6
 }
