@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-26T13:13:42.834921+00:00",
+ "fetched_at": "2026-12-27T13:25:43.342244+00:00",
  "items": [
   {
    "arxiv": "https://arxiv.org/abs/2612.41450",
@@ -11,7 +11,7 @@
     "Hao Zhang",
     "Yiwen Xie"
    ],
-   "comments": 2,
+   "comments": 6,
    "date": "2026-12-23T19:00:00+00:00",
    "github": "https://github.com/AgentExams/RSIBench",
    "id": "2612.41450",
@@ -19,7 +19,7 @@
    "linked": {
     "datasets": 0,
     "models": 0,
-    "spaces": 0,
+    "spaces": 2,
     "top_datasets": [],
     "top_models": []
    },
@@ -27,14 +27,14 @@
    "summary": "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedback, evolving those harnesses offers a…",
    "thumb": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.41450.png",
    "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
-   "upvotes": 177
+   "upvotes": 183
   },
   {
    "arxiv": "https://arxiv.org/abs/2612.41229",
    "authors": [
     "Jie Ying"
    ],
-   "comments": 2,
+   "comments": 4,
    "date": "2026-12-23T19:00:00+00:00",
    "github": "https://github.com/12869741/AIRBench",
    "id": "2612.41229",
@@ -50,7 +50,7 @@
    "summary": "LLMs increasingly help both write and review scientific papers. This overlap raises a fairness question: do LLM reviewers favor LLM-rewritten manuscripts over human-written versions of the same work? Such a preference could disadvantage authors who do not use…",
    "thumb": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.41229.png",
    "title": "Do LLM Reviewers Favor LLM-Rewritten Papers? Evidence from Neutral and Acceptance-Maximizing Rewrites",
-   "upvotes": 3
+   "upvotes": 4
   },
   {
    "arxiv": "https://arxiv.org/abs/2612.41084",
@@ -78,7 +78,7 @@
    "summary": "Video world models leverage video diffusion models to generate dynamic and interactive virtual worlds, yet struggle to maintain persistent world states and causal consistency. Code World Models (CWMs) address these challenges through executable code and…",
    "thumb": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.41084.png",
    "title": "World2Code: Rethinking the Role of Video Diffusion in Code World Models",
-   "upvotes": 2
+   "upvotes": 3
   },
   {
    "arxiv": "https://arxiv.org/abs/2612.40749",
@@ -106,7 +106,7 @@
    "summary": "On-Policy Self-Distillation (OPSD) offers an appealing approach to improving the reasoning capabilities of large language models by leveraging privileged context, such as reference solutions or environment feedback. However, recent studies show that such…",
    "thumb": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.40749.png",
    "title": "What Drives On-Policy Self-Distillation? From Privileged Information to Epistemic Contrast",
-   "upvotes": 7
+   "upvotes": 8
   },
   {
    "arxiv": "https://arxiv.org/abs/2612.40954",
@@ -141,26 +141,27 @@
    "authors": [
     "Lucian Bicsi"
    ],
-   "comments": 4,
+   "comments": 5,
    "date": "2026-12-23T19:00:00+00:00",
    "github": "https://github.com/hashgrid-labs/kvbits",
    "id": "2612.40502",
    "link": "https://huggingface.co/papers/2612.40502",
    "linked": {
     "datasets": 0,
-    "models": 2,
+    "models": 3,
     "spaces": 0,
     "top_datasets": [],
     "top_models": [
      "lucianbicsi/kvbits-qwen3-4b",
-     "lucianbicsi/kvbits-llama-3.1-8b-instruct"
+     "lucianbicsi/kvbits-llama-3.1-8b-instruct",
+     "lucianbicsi/kvbits-qwen3-32b"
     ]
    },
    "n_authors": 1,
    "summary": "Long-context LLM inference is bottlenecked by the KV cache. On Qwen3-4B, storing one token's keys and values in bf16 takes 147 KB, so a 24 GB GPU runs out of memory at just four concurrent 32k-token sequences (and at two on Llama-3.1-8B). We compress all…",
    "thumb": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.40502.png",
    "title": "The 2KB Token: Attending Directly to a Shared Cross-Layer KV Cache",
-   "upvotes": 12
+   "upvotes": 14
   },
   {
    "arxiv": "https://arxiv.org/abs/2612.41432",
@@ -189,7 +190,7 @@
    "summary": "Large language models (LLMs) can explain an algorithm far better than they can execute it themselves in text. Instead, we ask the LLM to write a single step of the algorithm into the weights of a block, and a looped transformer repeats the block as many times…",
    "thumb": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.41432.png",
    "title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
-   "upvotes": 8
+   "upvotes": 10
   },
   {
    "arxiv": "https://arxiv.org/abs/2612.41291",
@@ -201,7 +202,7 @@
     "Zetao Lian",
     "Ruiqi Chen"
    ],
-   "comments": 3,
+   "comments": 4,
    "date": "2026-12-23T19:00:00+00:00",
    "github": "https://github.com/suyoumo/3DGameAgentBench",
    "id": "2612.41291",
@@ -217,7 +218,7 @@
    "summary": "Coding agents can now turn natural language descriptions into playable 3D games. Over many turns of dialogue, users add new requirements and revise or withdraw earlier ones. Testing the latest request can miss a broken feature. Reusing every earlier test can…",
    "thumb": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.41291.png",
    "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
-   "upvotes": 138
+   "upvotes": 224
   },
   {
    "arxiv": "https://arxiv.org/abs/2612.40532",
@@ -245,7 +246,7 @@
    "summary": "We present WEDex, a real-world benchmark in which frontier models control a bimanual robot with two five-fingered hands. Every model uses the same harness: at each decision it sees three camera images and a text state report and answers with tool calls that…",
    "thumb": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.40532.png",
    "title": "WEDex: Can Frontier Models Control Two Dexterous Hands in the Real World?",
-   "upvotes": 3
+   "upvotes": 4
   },
   {
    "arxiv": "https://arxiv.org/abs/2612.41368",
@@ -257,7 +258,7 @@
     "Muxi Diao",
     "Lele Yang"
    ],
-   "comments": 2,
+   "comments": 4,
    "date": "2026-12-23T19:00:00+00:00",
    "github": null,
    "id": "2612.41368",
@@ -273,7 +274,7 @@
    "summary": "Reliable execution of long-horizon LLM agents in complex tool-use environments depends decisively on the surrounding agent harness - the scaffold governing prompts, planning, tools, memory, and context engineering. We address this in RSI-Galaxy (Evolve, Scale…",
    "thumb": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.41368.png",
    "title": "RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents",
-   "upvotes": 32
+   "upvotes": 34
   },
   {
    "arxiv": "https://arxiv.org/abs/2612.39173",
@@ -303,7 +304,7 @@
    "summary": "Action-conditioned world models (ACWMs) predict future observations from past frames and robot actions, and are increasingly used in place of real-world interaction for policy learning, planning, and evaluation. In these settings, a prediction is useful only…",
    "thumb": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.39173.png",
    "title": "DreamTamer: From Lucky Samples to Reliable Futures in Action Conditioned World Models",
-   "upvotes": 4
+   "upvotes": 5
   },
   {
    "arxiv": "https://arxiv.org/abs/2612.41332",
@@ -333,7 +334,7 @@
    "summary": "Multimodal large language models are increasingly deployed as agents for professional work, making it essential to evaluate whether advances in their capabilities translate into reliable completion of workflows traditionally carried out by human experts. We…",
    "thumb": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.41332.png",
    "title": "CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows",
-   "upvotes": 9
+   "upvotes": 10
   },
   {
    "arxiv": "https://arxiv.org/abs/2612.40097",
@@ -345,7 +346,7 @@
     "Zebin Zhao",
     "Yifan Yuan"
    ],
-   "comments": 3,
+   "comments": 4,
    "date": "2026-12-23T19:00:00+00:00",
    "github": null,
    "id": "2612.40097",
@@ -361,7 +362,7 @@
    "summary": "LLM agents build on prior work, whether resuming their own tasks or collaborating with others. Natural language offers a flexible way to carry working state across stages. Yet even an agent with a perfect understanding of the past must decide what to carry…",
    "thumb": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.40097.png",
    "title": "State in Plain Words: How Language Reshapes Work Across LLM Agent Handoffs",
-   "upvotes": 10
+   "upvotes": 12
   },
   {
    "arxiv": "https://arxiv.org/abs/2612.41441",
@@ -421,7 +422,7 @@
    "summary": "Comparisons between vision-language-action models (VLAs) and world action models (WAMs) usually conflate differences in pretrained backbones, action experts, and training data. We present a controlled comparison built on two pretrained backbones of comparable…",
    "thumb": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.41454.png",
    "title": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
-   "upvotes": 13
+   "upvotes": 15
   },
   {
    "arxiv": "https://arxiv.org/abs/2612.41443",
@@ -440,20 +441,22 @@
    "link": "https://huggingface.co/papers/2612.41443",
    "linked": {
     "datasets": 1,
-    "models": 1,
+    "models": 3,
     "spaces": 1,
     "top_datasets": [
      "Enderfga/PixRenderer-Data"
     ],
     "top_models": [
-     "Enderfga/PixRenderer"
+     "Enderfga/PixRenderer",
+     "vanch007/PixRenderer-MLX-Q8",
+     "vanch007/PixRenderer-MLX-Q4"
     ]
    },
    "n_authors": 10,
    "summary": "Generative reference renderers turn the rough output of a game engine or simulator into photorealistic video. Interactive use asks for efficiency, since each chunk must appear with little delay, and for controllability, since a reference can be anything from…",
    "thumb": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.41443.png",
    "title": "PixRenderer: VAE-Free Streaming Generative Reference Rendering",
-   "upvotes": 26
+   "upvotes": 34
   },
   {
    "arxiv": "https://arxiv.org/abs/2612.41057",
@@ -472,16 +475,18 @@
    "link": "https://huggingface.co/papers/2612.41057",
    "linked": {
     "datasets": 0,
-    "models": 0,
+    "models": 1,
     "spaces": 0,
     "top_datasets": [],
-    "top_models": []
+    "top_models": [
+     "ewin-reg/lfm3-1.7b-openfrontier-math"
+    ]
    },
    "n_authors": 11,
    "summary": "Reinforcement learning (RL) with verifiable rewards substantially improves the reasoning ability of large language models (LLMs), yet realistic off-policy training, characterized by asynchronous rollouts, policy staleness, and training-inference mismatch…",
    "thumb": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.41057.png",
    "title": "Nesterov Policy Optimization",
-   "upvotes": 13
+   "upvotes": 14
   },
   {
    "arxiv": "https://arxiv.org/abs/2612.40964",
@@ -509,7 +514,7 @@
    "summary": "Robot learning depends on environments in which to collect data, train policies, and evaluate their performance. On real robots, hardware costs and repeated scene resets make it difficult to run many trials in parallel. We present MoRA-World, a hybrid neural…",
    "thumb": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.40964.png",
    "title": "MoRA-World: A World Robots Can Practice In",
-   "upvotes": 18
+   "upvotes": 20
   },
   {
    "arxiv": "https://arxiv.org/abs/2612.31967",
@@ -537,7 +542,7 @@
    "summary": "Human civilization achieves major breakthroughs in science, engineering, and global commerce not through isolated individuals, but through lasting organizations whose clear roles, shared memory, and operating rules outlive any single member. By contrast…",
    "thumb": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.31967.png",
    "title": "Organizational AGI: From Autonomous Agents to Self-Evolving Organizations",
-   "upvotes": 79
+   "upvotes": 59
   },
   {
    "arxiv": "https://arxiv.org/abs/2612.41052",
@@ -590,7 +595,7 @@
    "summary": "Knowledge distillation (KD) typically transfers knowledge by matching paired teacher and student representations or predictions, overlooking potential variations in the predictability of teacher knowledge from student representations. In this paper, we…",
    "thumb": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2507.14503.png",
    "title": "Knowledge Distillation as Conditional Generation",
-   "upvotes": 1
+   "upvotes": 2
   },
   {
    "arxiv": "https://arxiv.org/abs/2612.38888",
@@ -618,7 +623,7 @@
    "summary": "Post-training shapes LLM behavior, e.g., by aligning models with user preferences and scaling test-time compute through long reasoning trajectories. While post-training rarely teaches models new facts about the world, it might induce forgetting of factual…",
    "thumb": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.38888.png",
    "title": "Did Your LLM Really Forget? Measuring Factual Recall During LLM Post-Training",
-   "upvotes": 22
+   "upvotes": 24
   },
   {
    "arxiv": "https://arxiv.org/abs/2612.39004",
@@ -1220,7 +1225,7 @@
    "summary": "Determining the optimal convergence rate of adaptive gradient descent is a fundamental problem in first-order optimization. For smooth convex minimization, the Silver Stepsize Schedule attains the optimal worst-case rate Θ(T^{-s}) among deterministic…",
    "thumb": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.38130.png",
    "title": "Adaptive Gradient Descent Breaks the Silver Rate",
-   "upvotes": 9
+   "upvotes": 10
   },
   {
    "arxiv": "https://arxiv.org/abs/2612.39025",
@@ -1276,7 +1281,7 @@
    "summary": "We present Multivac-RSI, a platform for general recursive self-improvement aimed at evolving arbitrary objects toward diverse objectives. Acting as a mediated bridge between improvement algorithms and experimental environments, the platform pairs a Unified…",
    "thumb": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.39353.png",
    "title": "Multivac-RSI: Enabling General Recursive Self-Improvement with a Unified Loop and Gate",
-   "upvotes": 47
+   "upvotes": 48
   },
   {
    "arxiv": "https://arxiv.org/abs/2612.38977",
@@ -1295,13 +1300,13 @@
    "link": "https://huggingface.co/papers/2612.38977",
    "linked": {
     "datasets": 0,
-    "models": 16,
+    "models": 20,
     "spaces": 0,
     "top_datasets": [],
     "top_models": [
      "inclusionAI/Uni-Merge-Qwen3.5-0.8B-DomainMix-16in1",
      "inclusionAI/Uni-Merge-Qwen3.5-9B-DomainMix-16in1",
-     "inclusionAI/Uni-Merge-Qwen3.5-9B-General-10in1"
+     "inclusionAI/Uni-Merge-Qwen3.5-4B-DomainMix-16in1"
     ]
    },
    "n_authors": 8,
@@ -1364,7 +1369,7 @@
    "summary": "Recent advances in 3D generation have enabled high-quality object synthesis, yet most generated assets remain static, limiting their use in physical simulation and embodied learning. A simulation-ready articulated asset must specify not only its geometry and…",
    "thumb": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.39800.png",
    "title": "From Parts to Sim: Bottom-Up Autoregressive Generation of Sim-Ready 3D Assets",
-   "upvotes": 9
+   "upvotes": 11
   },
   {
    "arxiv": "https://arxiv.org/abs/2612.38897",
@@ -1428,7 +1433,7 @@
    "summary": "Generative world modeling transforms limited observations into a coherent 3D world for traversal across sparse views, continuous trajectories, and multiple routes. View-based models synthesize separated views without guaranteeing trajectory smoothness…",
    "thumb": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.39578.png",
    "title": "WorldVerse: Any Views To Compose, One World To Traverse",
-   "upvotes": 36
+   "upvotes": 37
   },
   {
    "arxiv": "https://arxiv.org/abs/2612.39741",
@@ -3743,7 +3748,7 @@
    "summary": "The data that people and instruments produce extend far beyond text, images, audio and video: medical volumes, physiological and seismic signals, radar, 3D scans, and their combinations. Native omni-modal models ingest only 15 of the 126 modalities in the…",
    "thumb": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.35524.png",
    "title": "Omni-Agent: Harnessing Agents for Any Modality",
-   "upvotes": 61
+   "upvotes": 68
   },
   {
    "arxiv": "https://arxiv.org/abs/2612.35372",
@@ -4380,7 +4385,7 @@
    "summary": "Human understanding ranges from reading subtle changes in expression and posture to interpreting behavior in complex social settings. Multimodal large language models can describe an event in considerable detail yet struggle to give a coherent account of each…",
    "thumb": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.32047.png",
    "title": "Human-Venus: A Vision-Language Model for Human-Centric Image and Video Understanding",
-   "upvotes": 10
+   "upvotes": 11
   },
   {
    "arxiv": "https://arxiv.org/abs/2612.32186",
@@ -4407,7 +4412,7 @@
    "summary": "Hybrid language models interleave fixed-size linear recurrence with softmax attention to bound long-context KV-cache memory during serving. Yet evicting historical KV entries while retaining valid recurrent states drives hybrid models into severe repetition…",
    "thumb": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.32186.png",
    "title": "ReSink: Why Retaining Recurrent State Breaks Attention Sinks in Hybrid LLM",
-   "upvotes": 75
+   "upvotes": 78
   },
   {
    "arxiv": "https://arxiv.org/abs/2612.04365",
@@ -15878,509 +15883,6 @@
    "thumb": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.11317.png",
    "title": "LQ-Molecule: Modeling all-atom biomolecular dynamics",
    "upvotes": 13
-  },
-  {
-   "arxiv": "https://arxiv.org/abs/2612.10113",
-   "authors": [
-    "Yuekai Xu",
-    "Zixuan Liu",
-    "Aaron Honjaya",
-    "Yue Wu",
-    "Linda Shapiro",
-    "Naoto Usuyama"
-   ],
-   "comments": 1,
-   "date": "2026-12-05T19:00:00+00:00",
-   "github": "https://github.com/ZucksLiu/SynOphsis",
-   "id": "2612.10113",
-   "link": "https://huggingface.co/papers/2612.10113",
-   "linked": {
-    "datasets": 0,
-    "models": 0,
-    "spaces": 1,
-    "top_datasets": [],
-    "top_models": []
-   },
-   "n_authors": 12,
-   "summary": "An ophthalmic examination records several 2D modalities, an OCT volume and the en-face image registered to it. Clinicians often read several of these images together. However, existing generative models handle one modality or dimensionality at a time, and…",
-   "thumb": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.10113.png",
-   "title": "SynOphsis: Unified Ophthalmic Image and Volume Generation Across Modalities and Dimensions",
-   "upvotes": 1
-  },
-  {
-   "arxiv": "https://arxiv.org/abs/2612.10013",
-   "authors": [
-    "Paul Pacaud",
-    "Moritz Bohle",
-    "Juliette Marrie",
-    "Javier Alejandro Lopetegui Gonzalez",
-    "Cordelia Schmid",
-    "Shizhe Chen"
-   ],
-   "comments": 1,
-   "date": "2026-12-05T19:00:00+00:00",
-   "github": "https://github.com/paulpacaud/roboprogress",
-   "id": "2612.10013",
-   "link": "https://huggingface.co/papers/2612.10013",
-   "linked": {
-    "datasets": 0,
-    "models": 0,
-    "spaces": 0,
-    "top_datasets": [],
-    "top_models": []
-   },
-   "n_authors": 6,
-   "summary": "Robotic reward models provide fine-grained feedback for policy learning by estimating task progress from visual observations. However, existing training datasets contain limited failure examples, often labeled only by their final outcomes rather than when…",
-   "thumb": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.10013.png",
-   "title": "RoboProgress: Dense Reward Prediction with Spatio-Temporal Reasoning",
-   "upvotes": 1
-  },
-  {
-   "arxiv": "https://arxiv.org/abs/2612.09390",
-   "authors": [
-    "Xinyan Gao",
-    "Chengzhi Mao"
-   ],
-   "comments": 1,
-   "date": "2026-12-05T19:00:00+00:00",
-   "github": null,
-   "id": "2612.09390",
-   "link": "https://huggingface.co/papers/2612.09390",
-   "linked": {
-    "datasets": 0,
-    "models": 0,
-    "spaces": 0,
-    "top_datasets": [],
-    "top_models": []
-   },
-   "n_authors": 2,
-   "summary": "What does a multimodal model miss when it looks at an image? We introduce Visual Self-Interpretation, which uses a unified multimodal model's image generation capabilities to visualize its internal representations. We find that a model is more accurate when…",
-   "thumb": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.09390.png",
-   "title": "Drawing What Multimodal Models See Reveals What They Miss",
-   "upvotes": 0
-  },
-  {
-   "arxiv": "https://arxiv.org/abs/2612.10031",
-   "authors": [
-    "Darpan Aswal",
-    "Maxime Méloux",
-    "Flora Helmers",
-    "Yongxin Zhou",
-    "Xinhao Zhang",
-    "Giada Dirupo"
-   ],
-   "comments": 1,
-   "date": "2026-12-05T19:00:00+00:00",
-   "github": null,
-   "id": "2612.10031",
-   "link": "https://huggingface.co/papers/2612.10031",
-   "linked": {
-    "datasets": 0,
-    "models": 0,
-    "spaces": 0,
-    "top_datasets": [],
-    "top_models": []
-   },
-   "n_authors": 9,
-   "summary": "AI interpretability has a false-positive problem: its methods can yield convincing explanations even for untrained networks. While recent work has documented many such failures and the controls that catch them, it remains unclear whether these best practices…",
-   "thumb": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.10031.png",
-   "title": "Is AI Interpretability Out of Control? Mapping and Auditing Methodological Risks",
-   "upvotes": 0
-  },
-  {
-   "arxiv": "https://arxiv.org/abs/2612.09775",
-   "authors": [
-    "Yunzhi Yao",
-    "Ningyu Zhang",
-    "Buqiang Xu",
-    "Hao Deng",
-    "Xu Wang",
-    "Shumin Deng"
-   ],
-   "comments": 1,
-   "date": "2026-12-05T19:00:00+00:00",
-   "github": null,
-   "id": "2612.09775",
-   "link": "https://huggingface.co/papers/2612.09775",
-   "linked": {
-    "datasets": 0,
-    "models": 0,
-    "spaces": 0,
-    "top_datasets": [],
-    "top_models": []
-   },
-   "n_authors": 9,
-   "summary": "Knowledge editing aims to update the factual knowledge of large language models (LLMs) without full retraining, while preserving unrelated knowledge and general capabilities. Recent methods inspired by the 'FFN-as-memory' view have achieved promising results…",
-   "thumb": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.09775.png",
-   "title": "Knowledge Circuits for Knowledge Manipulation in Large Language Models",
-   "upvotes": 13
-  },
-  {
-   "arxiv": "https://arxiv.org/abs/2612.10041",
-   "authors": [
-    "Krzysztof Ociepa",
-    "Łukasz Flis",
-    "Krzysztof Wróbel",
-    "Adrian Gwoździej",
-    "Karol Jezierski",
-    "Igor Ciuciura"
-   ],
-   "comments": 1,
-   "date": "2026-12-05T19:00:00+00:00",
-   "github": null,
-   "id": "2612.10041",
-   "link": "https://huggingface.co/papers/2612.10041",
-   "linked": {
-    "datasets": 0,
-    "models": 2,
-    "spaces": 1,
-    "top_datasets": [],
-    "top_models": [
-     "speakleash/Bielik-11B-v3.1-Instruct",
-     "speakleash/Bielik-11B-v3.2-Instruct"
-    ]
-   },
-   "n_authors": 6,
-   "summary": "We present Bielik 11B v3.2, a multilingual post-training iteration of the Bielik 11B v3 series. It delivers improvements in language understanding, reasoning, instruction following, tool use, and agentic capabilities without increasing the model size. It is…",
-   "thumb": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.10041.png",
-   "title": "Bielik 11B v3.2: Multilingual Continual Pre-training and Post-training for European Languages",
-   "upvotes": 8
-  },
-  {
-   "arxiv": "https://arxiv.org/abs/2612.10066",
-   "authors": [
-    "Agneet Chatterjee",
-    "Chitta Baral",
-    "Yezhou Yang",
-    "Radomír Měch",
-    "Kevin Blackburn-Matzen",
-    "Matheus Gadelha"
-   ],
-   "comments": 1,
-   "date": "2026-12-05T19:00:00+00:00",
-   "github": null,
-   "id": "2612.10066",
-   "link": "https://huggingface.co/papers/2612.10066",
-   "linked": {
-    "datasets": 0,
-    "models": 0,
-    "spaces": 0,
-    "top_datasets": [],
-    "top_models": []
-   },
-   "n_authors": 7,
-   "summary": "Controllable video generation methods typically specify motion through references aligned to the output video, coupling articulation to the placement, scale and viewpoint of the reference. This complicates reusing a performance for different characters or…",
-   "thumb": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.10066.png",
-   "title": "MoTIF: Motion, Trajectory, and Identity Factorization for Multi-Subject Video Generation",
-   "upvotes": 1
-  },
-  {
-   "arxiv": "https://arxiv.org/abs/2612.09310",
-   "authors": [
-    "Chengxiang Huang",
-    "Haopeng Zhang",
-    "Rui Dai",
-    "Kaikui Liu",
-    "Xiangxiang Chu",
-    "Piotr Koniusz"
-   ],
-   "comments": 1,
-   "date": "2026-12-05T19:00:00+00:00",
-   "github": "https://github.com/AMAP-ML/ECOS",
-   "id": "2612.09310",
-   "link": "https://huggingface.co/papers/2612.09310",
-   "linked": {
-    "datasets": 0,
-    "models": 0,
-    "spaces": 1,
-    "top_datasets": [],
-    "top_models": []
-   },
-   "n_authors": 6,
-   "summary": "On-policy self-distillation (OPSD) provides dense token-level supervision on a student's own trajectories. Reward extrapolation strengthens this supervision by amplifying teacher--student log-probability gaps, producing more discriminative targets that can…",
-   "thumb": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.09310.png",
-   "title": "ECOS: Exploration-Calibrated On-Policy Self-Distillation",
-   "upvotes": 78
-  },
-  {
-   "arxiv": "https://arxiv.org/abs/2612.09934",
-   "authors": [
-    "Yunfeng Wu",
-    "Liwei Xu",
-    "Zihao He",
-    "Songhua Liu"
-   ],
-   "comments": 1,
-   "date": "2026-12-05T19:00:00+00:00",
-   "github": "https://github.com/WillWu111/MiniMax-H3-on-Ascend-NPUs",
-   "id": "2612.09934",
-   "link": "https://huggingface.co/papers/2612.09934",
-   "linked": {
-    "datasets": 0,
-    "models": 1,
-    "spaces": 0,
-    "top_datasets": [],
-    "top_models": [
-     "aaaaxiaoxu/Ascend-H3"
-    ]
-   },
-   "n_authors": 4,
-   "summary": "We propose Ascend-H3, a full-stack acceleration framework for MiniMax-H3 on NPU, involving sparse kernel designs, generation pipelines, parallelism strategies, etc. First, Video Sparse Attention (VSA) accelerates attention on GPU through dynamic block…",
-   "thumb": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.09934.png",
-   "title": "MiniMax-H3 on Ascend NPUs: Comprehensive Optimization for Efficient Deployment",
-   "upvotes": 9
-  },
-  {
-   "arxiv": "https://arxiv.org/abs/2612.09674",
-   "authors": [
-    "Yatai Ji",
-    "Shanlin Sun",
-    "Tian Xie",
-    "Shoufa Chen",
-    "Tan Wang",
-    "Dake Chen"
-   ],
-   "comments": 1,
-   "date": "2026-12-05T19:00:00+00:00",
-   "github": "https://github.com/facebookresearch/fuxi",
-   "id": "2612.09674",
-   "link": "https://huggingface.co/papers/2612.09674",
-   "linked": {
-    "datasets": 0,
-    "models": 0,
-    "spaces": 0,
-    "top_datasets": [],
-    "top_models": []
-   },
-   "n_authors": 16,
-   "summary": "Unified multimodal models aim to understand, generate, and edit visual content within a single network, so that the same visual knowledge can support perception, reasoning, and synthesis. In practice, however, understanding and generation place different…",
-   "thumb": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.09674.png",
-   "title": "Fuxi: Conflict-Aware Tri-Level Coordination for Unified Multimodal Understanding and Generation",
-   "upvotes": 17
-  },
-  {
-   "arxiv": "https://arxiv.org/abs/2612.09718",
-   "authors": [
-    "Ruowen Zhao",
-    "Rongxu Cui",
-    "Jingrui Pang",
-    "Zuyan Liu",
-    "Jiangfeng Liu",
-    "Jiahui Tian"
-   ],
-   "comments": 2,
-   "date": "2026-12-05T19:00:00+00:00",
-   "github": "https://github.com/zhaorw02/DexWAM",
-   "id": "2612.09718",
-   "link": "https://huggingface.co/papers/2612.09718",
-   "linked": {
-    "datasets": 0,
-    "models": 1,
-    "spaces": 0,
-    "top_datasets": [],
-    "top_models": [
-     "zzzrw/DexWAM"
-    ]
-   },
-   "n_authors": 12,
-   "summary": "Learning generalist dexterous policies requires large and diverse manipulation data, yet collecting real-robot demonstrations at scale remains expensive and difficult. In contrast, egocentric human demonstrations offer a scalable source of supervision, but…",
-   "thumb": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.09718.png",
-   "title": "DexWAM: Learning General Dexterous World Action Model from Egocentric Human Data",
-   "upvotes": 27
-  },
-  {
-   "arxiv": "https://arxiv.org/abs/2612.09279",
-   "authors": [
-    "Eduardo Terrés-Caballero",
-    "Alejandro García-Castellanos"
-   ],
-   "comments": 1,
-   "date": "2026-12-05T19:00:00+00:00",
-   "github": "https://github.com/EduardoTerres/RiemannianFisherModelMerging",
-   "id": "2612.09279",
-   "link": "https://huggingface.co/papers/2612.09279",
-   "linked": {
-    "datasets": 0,
-    "models": 0,
-    "spaces": 0,
-    "top_datasets": [],
-    "top_models": []
-   },
-   "n_authors": 2,
-   "summary": "Model merging combines several finetuned experts into a single set of weights, but most merging methods assume a Euclidean weight space. In Orthogonal Finetuning (OFT), adapters lie on the Riemannian manifold SO(n), calling for the need of geometrically…",
-   "thumb": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.09279.png",
-   "title": "Fisher-Weighted Riemannian Model Merging for Orthogonal Finetuning",
-   "upvotes": 0
-  },
-  {
-   "arxiv": "https://arxiv.org/abs/2612.09588",
-   "authors": [
-    "Weiqi Xu",
-    "Weiwei Chen",
-    "Xunhao Lai",
-    "Linxuan Li",
-    "Jize Guo",
-    "Simin Xiong"
-   ],
-   "comments": 1,
-   "date": "2026-12-05T19:00:00+00:00",
-   "github": null,
-   "id": "2612.09588",
-   "link": "https://huggingface.co/papers/2612.09588",
-   "linked": {
-    "datasets": 0,
-    "models": 0,
-    "spaces": 0,
-    "top_datasets": [],
-    "top_models": []
-   },
-   "n_authors": 19,
-   "summary": "Sparse attention makes long-context LLM inference tractable, yet multi-turn agent workflows still accumulate massive KV histories across tool calls and reasoning turns. With relevant blocks shifting dynamically across steps, retaining the full KV state…",
-   "thumb": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.09588.png",
-   "title": "MFlashKV: LLM Model and Storage Infrastructure Co-Design for High-Performance Sparse Attention Serving",
-   "upvotes": 2
-  },
-  {
-   "arxiv": "https://arxiv.org/abs/2612.10052",
-   "authors": [
-    "Farid Adilazuarda",
-    "Piotr Nawrot",
-    "Edoardo M. Ponti"
-   ],
-   "comments": 2,
-   "date": "2026-12-05T19:00:00+00:00",
-   "github": "https://github.com/atom-llm/atom",
-   "id": "2612.10052",
-   "link": "https://huggingface.co/papers/2612.10052",
-   "linked": {
-    "datasets": 0,
-    "models": 3,
-    "spaces": 0,
-    "top_datasets": [],
-    "top_models": [
-     "atom-llm/atom-Qwen3-4B-Thinking-2507-full",
-     "atom-llm/atom-Qwen3-4B-Thinking-2507-dms",
-     "atom-llm/atom-Qwen3-4B-Thinking-2507-refmem"
-    ]
-   },
-   "n_authors": 3,
-   "summary": "Memory in Transformers is passively retained: key-value pairs grow linearly with context, dominating peak memory and latency in training and inference. Human and chip memory, by contrast, survives only when actively refreshed. Existing methods either…",
-   "thumb": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.10052.png",
-   "title": "Training at Long Context via an Adaptive-Size Refreshable Memory",
-   "upvotes": 9
-  },
-  {
-   "arxiv": "https://arxiv.org/abs/2612.09618",
-   "authors": [
-    "Woonho Ko",
-    "Minjun Kim",
-    "Hyun-kyu Ko",
-    "Younghyun Kim",
-    "Woojeong Baek",
-    "Eunbyung Park"
-   ],
-   "comments": 2,
-   "date": "2026-12-05T19:00:00+00:00",
-   "github": "https://github.com/kowoonho/Worlds-at-Anchor",
-   "id": "2612.09618",
-   "link": "https://huggingface.co/papers/2612.09618",
-   "linked": {
-    "datasets": 1,
-    "models": 1,
-    "spaces": 1,
-    "top_datasets": [
-     "woonhoko/worlds-at-anchor-dataset"
-    ],
-    "top_models": [
-     "woonhoko/worlds-at-anchor"
-    ]
-   },
-   "n_authors": 6,
-   "summary": "Multi-agent video world models generate future observations for agents moving through a shared environment. A central challenge is maintaining scene consistency across agents, especially when generating regions not visible in their initial frames. Existing…",
-   "thumb": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.09618.png",
-   "title": "Worlds at Anchor: Consistent Multi-Agent World Generation with 3D Anchors",
-   "upvotes": 15
-  },
-  {
-   "arxiv": "https://arxiv.org/abs/2612.09384",
-   "authors": [
-    "Hongcheng Gao",
-    "Yipeng Wei",
-    "Hongda Li",
-    "Xinyi Zhou",
-    "Jianwei Wen",
-    "Yi Li"
-   ],
-   "comments": 2,
-   "date": "2026-12-05T19:00:00+00:00",
-   "github": "https://github.com/Zhiman-BJ/SiliconCoder",
-   "id": "2612.09384",
-   "link": "https://huggingface.co/papers/2612.09384",
-   "linked": {
-    "datasets": 0,
-    "models": 1,
-    "spaces": 0,
-    "top_datasets": [],
-    "top_models": [
-     "zhiman-ai/SiliconCoder"
-    ]
-   },
-   "n_authors": 10,
-   "summary": "Large language models (LLMs) are adept at generating general-purpose code but struggle in semiconductor engineering, where programs must follow the interfaces and conventions of specific industrial software, and such code is scarce in general training data…",
-   "thumb": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.09384.png",
-   "title": "SiliconCoder: Learning to Code Professionally across the Semiconductor Design Flow",
-   "upvotes": 15
-  },
-  {
-   "arxiv": "https://arxiv.org/abs/2612.09835",
-   "authors": [
-    "Kaixiang Shu"
-   ],
-   "comments": 1,
-   "date": "2026-12-05T19:00:00+00:00",
-   "github": "https://github.com/k-Jayus/CLB",
-   "id": "2612.09835",
-   "link": "https://huggingface.co/papers/2612.09835",
-   "linked": {
-    "datasets": 0,
-    "models": 0,
-    "spaces": 0,
-    "top_datasets": [],
-    "top_models": []
-   },
-   "n_authors": 1,
-   "summary": "Across GPT-2 Small, Gemma-2-2B, and Llama-3.1-8B, replacing individual words in natural text induces layerwise hidden-state directions that generalize to unseen contexts (even sentences where those words never appear) and causally steer predictions. Building…",
-   "thumb": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.09835.png",
-   "title": "Words as Coordinates: Replacing Sparse Autoencoders with Counterfactual Lexical Bases",
-   "upvotes": 1
-  },
-  {
-   "arxiv": "https://arxiv.org/abs/2612.09152",
-   "authors": [
-    "Chao Liu",
-    "Yinhan Zhang",
-    "Yi He",
-    "Yue Ma",
-    "Anyi Rao",
-    "Yeying Jin"
-   ],
-   "comments": 1,
-   "date": "2026-12-05T15:14:26+00:00",
-   "github": "https://github.com/YeyingLab/LoopHR",
-   "id": "2612.09152",
-   "link": "https://huggingface.co/papers/2612.09152",
-   "linked": {
-    "datasets": 0,
-    "models": 0,
-    "spaces": 0,
-    "top_datasets": [],
-    "top_models": []
-   },
-   "n_authors": 6,
-   "summary": "High-resolution text-to-image generation aims to synthesize images far beyond the training resolution of a diffusion model from a text prompt alone. Existing training-free methods either run a large backbone on the whole canvas, which leaves its trained token…",
-   "thumb": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.09152.png",
-   "title": "LoopHR: Efficient High-Resolution Image Generation via Detail-Aware Loop Allocation",
-   "upvotes": 2
   }
  ],
  "source": "Hugging Face Daily Papers",
